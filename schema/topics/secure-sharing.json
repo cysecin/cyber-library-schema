@@ -1,0 +1,229 @@
+{
+  "id": "secure-sharing",
+  "area": "data-email",
+  "name": "Secure file sharing and messaging",
+  "summary": "Encrypted email, messaging and file transfer.",
+  "audience_sizes": [
+    "H",
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(e)(1)",
+      "t": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(3)",
+      "t": "Protect by encryption all customer information held or transmitted by you both in transit over external networks and at rest."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.c",
+      "t": "Encryption of electronic customer information, including while in transit or in storage on networks or systems to which unauthorized individuals may have access"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.8",
+      "t": "Implement cryptographic mechanisms to prevent unauthorized disclosure of CUI during transmission unless otherwise protected by alternative physical safeguards."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "e2e",
+      "t": "Nobody in between can read it",
+      "s": "lets nobody in between read it",
+      "y": "Normal email can be read at every stop on the way.",
+      "q": "Who besides the receiver can open the file, your staff included?",
+      "r": [
+        [
+          "cis",
+          "3.10"
+        ],
+        [
+          "csf",
+          "PR.DS-02"
+        ]
+      ]
+    },
+    {
+      "k": "easy",
+      "t": "The other person needs nothing installed",
+      "s": "needs nothing installed by the other person",
+      "y": "If it is hard, people send the file by normal email.",
+      "q": "What does the other person have to do to open our file?",
+      "r": []
+    },
+    {
+      "k": "undo",
+      "t": "You can take a file back",
+      "s": "lets you take a file back",
+      "y": "The wrong address happens every week.",
+      "q": "After we take a file back, what can the other person keep?",
+      "r": []
+    },
+    {
+      "k": "auto",
+      "t": "Encrypts by itself when it sees sensitive data",
+      "s": "encrypts by itself when it sees sensitive data",
+      "y": "People forget.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "3.13"
+        ]
+      ]
+    },
+    {
+      "k": "big",
+      "t": "Sends large files",
+      "s": "sends large files",
+      "y": "Otherwise they use a free site.",
+      "q": "How large a file can we send in this plan?",
+      "r": []
+    },
+    {
+      "k": "log",
+      "t": "Shows who opened it and when",
+      "s": "shows who opened it and when",
+      "y": "Regulators ask for it.",
+      "q": "For how long can we see who opened a file, and when?",
+      "r": [
+        [
+          "cis",
+          "3.14"
+        ]
+      ]
+    },
+    {
+      "k": "rule",
+      "t": "Signs the health and government papers you need",
+      "s": "signs the health and government papers you need",
+      "y": "A hospital can't use it without one.",
+      "q": "Which health or government papers do you sign, and in which plan?",
+      "r": [
+        [
+          "hipaa",
+          "164.308(b)(1)"
+        ]
+      ]
+    },
+    {
+      "k": "pqc",
+      "t": "Post-quantum encryption",
+      "s": "uses post-quantum encryption",
+      "y": "A contract or a health record must stay secret for decades.",
+      "q": "Is post-quantum encryption on for every file, and which method is it?",
+      "r": [
+        [
+          "fips203",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xmonth",
+      "t": "Paid by the month",
+      "s": "can be paid month by month",
+      "y": "You can leave when it does not fit, without paying for the rest of a year.",
+      "q": "Can we pay month by month, and stop with a month’s notice?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xgoogle",
+      "t": "Works with Google Workspace",
+      "s": "works with Google Workspace",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Google Workspace edition does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

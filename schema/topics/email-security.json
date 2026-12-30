@@ -1,0 +1,189 @@
+{
+  "id": "email-security",
+  "area": "data-email",
+  "name": "Email security",
+  "summary": "Filters that stop phishing, malware and impersonation in email.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(5)(ii)(B)",
+      "t": "Procedures for guarding against, detecting, and reporting malicious software."
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(xiii)",
+      "t": "Provide protection from malicious code at appropriate locations within organizational information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.2",
+      "t": "Provide protection from malicious code at designated locations within organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "bec",
+      "t": "Catches a fake boss or a fake supplier",
+      "s": "catches a fake boss or a fake supplier",
+      "y": "There is no virus in these emails, only a believable request for money.",
+      "q": "Can you show us what you would have caught in our mail last month?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-09"
+        ]
+      ]
+    },
+    {
+      "k": "links",
+      "t": "Checks links again when they are clicked",
+      "s": "checks links again when they are clicked",
+      "y": "A link can be safe at 8 and harmful at 9.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "9.3"
+        ]
+      ]
+    },
+    {
+      "k": "files",
+      "t": "Opens attachments in a safe place first",
+      "s": "opens attachments in a safe place first",
+      "y": "New malware is unknown to every list.",
+      "q": "How long is an email held while you test its attachment?",
+      "r": [
+        [
+          "cis",
+          "9.7"
+        ]
+      ]
+    },
+    {
+      "k": "pull",
+      "t": "Takes a bad email back out of every inbox",
+      "s": "takes a bad email back out of every inbox",
+      "y": "One person reports it, and nobody else sees it.",
+      "q": "After one person reports an email, how fast is it gone from every inbox?",
+      "r": [
+        [
+          "csf",
+          "RS.MI-02"
+        ]
+      ]
+    },
+    {
+      "k": "dmarc",
+      "t": "Stops others sending as your company (DMARC)",
+      "s": "stops others sending as your company (DMARC)",
+      "y": "Your customers get the fake invoice, and you get the call.",
+      "q": "How many weeks until fake mail in our name is refused?",
+      "r": [
+        [
+          "cis",
+          "9.5"
+        ]
+      ]
+    },
+    {
+      "k": "acct",
+      "t": "Notices when a mailbox is taken over",
+      "s": "notices when a mailbox is taken over",
+      "y": "A real mailbox is the best place to send a fake invoice from.",
+      "q": "What tells you a mailbox was taken over, and what happens next?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-03"
+        ]
+      ]
+    },
+    {
+      "k": "fit",
+      "t": "Connects to Microsoft 365 or Google without moving mail",
+      "s": "connects to Microsoft 365 or Google without moving mail",
+      "y": "No change to mail delivery, so it is live the same day.",
+      "q": "What access to our mailboxes do you need, and how is it removed?",
+      "r": []
+    },
+    {
+      "k": "out",
+      "t": "Stops sensitive mail going out",
+      "s": "stops sensitive mail going out",
+      "y": "The wrong address is the most common leak.",
+      "q": "When someone sends our data to the wrong address, what stops it?",
+      "r": [
+        [
+          "cis",
+          "3.13"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

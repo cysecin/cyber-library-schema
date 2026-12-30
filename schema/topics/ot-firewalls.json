@@ -1,0 +1,104 @@
+{
+  "id": "ot-firewalls",
+  "area": "industrial-iot",
+  "name": "Industrial firewalls",
+  "summary": "Boxes that wall off a plant from the office and the internet.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "awia",
+      "r": "Risk and resilience assessment",
+      "t": "Each community water system serving more than 3,300 persons must review its RRA at least once every five years …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(x)",
+      "t": "Monitor, control, and protect organizational communications … at the external boundaries and key internal boundaries of the information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.1",
+      "t": "Monitor, control, and protect communications (i.e., information transmitted or received by organizational systems) at the external boundaries and key internal boundaries of organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "sep",
+      "t": "Separates the plant from the office",
+      "s": "separates the plant from the office",
+      "y": "Most plant attacks start with an office email.",
+      "q": "If the office is attacked, what can still reach the plant?",
+      "r": [
+        [
+          "csf",
+          "PR.IR-01"
+        ]
+      ]
+    },
+    {
+      "k": "fail",
+      "t": "Fails without stopping the line",
+      "s": "fails without stopping the line",
+      "y": "A safety box that stops production will be unplugged.",
+      "q": "What happens to our traffic if the unit loses power?",
+      "r": [
+        [
+          "csf",
+          "PR.IR-03"
+        ]
+      ]
+    },
+    {
+      "k": "proto",
+      "t": "Reads industrial commands, not only addresses",
+      "s": "reads industrial commands, not only addresses",
+      "y": "It can allow reading a value and block changing it.",
+      "q": "Which of our controllers' languages does it understand?",
+      "r": []
+    },
+    {
+      "k": "tough",
+      "t": "Built for heat, dust and 24-volt power",
+      "s": "is built for heat, dust and 24-volt power",
+      "y": "Office equipment dies in a cabinet.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "cert",
+      "t": "Certified to the industrial standard (IEC 62443)",
+      "s": "is certified to the industrial standard (IEC 62443)",
+      "y": "It is the one buyers and insurers recognize.",
+      "q": "Which part and level of IEC 62443 is this model certified to?",
+      "r": [
+        [
+          "iec62443",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

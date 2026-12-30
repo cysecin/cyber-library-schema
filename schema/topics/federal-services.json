@@ -1,0 +1,88 @@
+{
+  "id": "federal-services",
+  "area": "services",
+  "name": "Security contractors for agencies",
+  "summary": "Firms that government agencies hire to run, build and defend.",
+  "audience_sizes": [
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "work",
+      "t": "Holds the contracts you need to use",
+      "s": "holds the contracts you need to use",
+      "y": "The contract you can use decides who you can hire.",
+      "q": "Which of our contracts can we order you on today?",
+      "r": []
+    },
+    {
+      "k": "run",
+      "t": "Can run it, not only advise",
+      "s": "can run it, not only advise",
+      "y": "A plan without hands stays on paper.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "who",
+      "t": "Says who will do the work",
+      "s": "says who will do the work",
+      "y": "The person who sells is not the one who comes.",
+      "q": "Which named people will be on our work, and what clearance do they hold today?",
+      "r": [
+        [
+          "csf",
+          "GV.RR-02"
+        ]
+      ]
+    },
+    {
+      "k": "deep",
+      "t": "Covers cloud, sign-in and plant",
+      "s": "covers cloud, sign-in and plant",
+      "y": "You will need all three before you finish.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "zero",
+      "t": "Has done zero trust work",
+      "s": "has done zero trust work",
+      "y": "Agencies have been told to build it. Few have finished.",
+      "q": "Which agency has finished with you, and what did it cost to run?",
+      "r": []
+    },
+    {
+      "k": "ir",
+      "t": "Can respond to a break-in",
+      "s": "can respond to a break-in",
+      "y": "One firm to call is faster than three.",
+      "q": "When we report a break-in, how soon does your own team start?",
+      "r": [
+        [
+          "csf",
+          "RS.MA-01"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "t": "Free to recommend any product",
+      "s": "is free to recommend any product",
+      "y": "Some earn more when you buy from a partner.",
+      "q": "What do you earn if we buy the product you recommend?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "tprm",
+  "area": "risk-people",
+  "name": "Third-party risk and security ratings",
+  "summary": "Tools that rate and question the security of suppliers.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(b)(1)",
+      "t": "… only if the covered entity obtains satisfactory assurances, in accordance with § 164.314(a), that the business associate will appropriately safeguard the information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(f)(3)",
+      "t": "Periodically assessing your service providers based on the risk they present and the continued adequacy of their safeguards."
+    },
+    {
+      "s": "glba",
+      "r": "III.D.3",
+      "t": "… monitor its service providers to confirm that they have satisfied their obligations …"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "who",
+      "t": "Ranks suppliers by what they can hurt",
+      "s": "ranks suppliers by what they can hurt",
+      "y": "You can't check four hundred the same way.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "15.3"
+        ],
+        [
+          "csf",
+          "GV.SC-04"
+        ]
+      ]
+    },
+    {
+      "k": "watch",
+      "t": "Watches them between yearly reviews",
+      "s": "watches them between yearly reviews",
+      "y": "A yearly form is old by February.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "15.6"
+        ],
+        [
+          "csf",
+          "GV.SC-07"
+        ]
+      ]
+    },
+    {
+      "k": "right",
+      "t": "The score is right, and the supplier can fix errors",
+      "s": "lets a supplier fix errors in its score",
+      "y": "Scores often count machines that aren't theirs.",
+      "q": "How does a supplier correct a mistake, and how long does it take?",
+      "r": []
+    },
+    {
+      "k": "form",
+      "t": "Sends and reads the questionnaires for you",
+      "s": "sends and reads the questionnaires for you",
+      "y": "Most time goes to chasing.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "15.5"
+        ]
+      ]
+    },
+    {
+      "k": "deep",
+      "t": "Shows who your suppliers depend on",
+      "s": "shows who your suppliers depend on",
+      "y": "One cloud or one file tool can stop them all at once.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "GV.SC-07"
+        ]
+      ]
+    },
+    {
+      "k": "news",
+      "t": "Tells you the same day one is breached",
+      "s": "tells you the same day one is breached",
+      "y": "Your customers will ask you before they tell you.",
+      "q": "After the last big supplier breach, how many hours until your customers heard?",
+      "r": [
+        [
+          "csf",
+          "RS.CO-02"
+        ]
+      ]
+    },
+    {
+      "k": "end",
+      "t": "Tracks the way out",
+      "s": "tracks the way out",
+      "y": "Old suppliers keep your data and their access.",
+      "q": "When we leave a supplier, how do you track our data and their access?",
+      "r": [
+        [
+          "cis",
+          "15.7"
+        ],
+        [
+          "csf",
+          "GV.SC-10"
+        ]
+      ]
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

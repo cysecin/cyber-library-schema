@@ -1,0 +1,113 @@
+{
+  "id": "home-network",
+  "area": "networks",
+  "name": "Router and Wi-Fi",
+  "summary": "The box that gives your home its internet, and the first door into it.",
+  "audience_sizes": [
+    "H"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "update",
+      "t": "Updates itself, and says until when",
+      "s": "updates itself, and says until when",
+      "y": "A router that gets no more updates stays open to every flaw found later.",
+      "q": "Until what date will this exact model get security updates by itself?",
+      "r": [
+        [
+          "cis",
+          "12.1"
+        ]
+      ]
+    },
+    {
+      "k": "wpa3",
+      "t": "Uses WPA3 for Wi-Fi",
+      "s": "uses WPA3 for Wi-Fi",
+      "y": "Older Wi-Fi protection can be guessed from the street.",
+      "q": "Is WPA3 on from the start, and which older devices lose Wi-Fi?",
+      "r": [
+        [
+          "cis",
+          "12.6"
+        ]
+      ]
+    },
+    {
+      "k": "split",
+      "t": "Keeps guests and smart devices apart",
+      "s": "keeps guests and smart devices apart",
+      "y": "A cheap camera should not reach your laptop.",
+      "q": "What keeps a hacked camera away from our laptops?",
+      "r": [
+        [
+          "cis",
+          "12.2"
+        ]
+      ]
+    },
+    {
+      "k": "block",
+      "t": "Blocks harmful sites for the whole house",
+      "s": "blocks harmful sites for the whole house",
+      "y": "TVs and game consoles can't run protection of their own.",
+      "q": "Which of our devices are left out when you block harmful sites?",
+      "r": [
+        [
+          "cis",
+          "9.2"
+        ]
+      ]
+    },
+    {
+      "k": "kids",
+      "t": "Has parental controls",
+      "s": "has parental controls",
+      "y": "Bedtime and adult sites, set in one place.",
+      "q": "What can we set for each child, and what costs extra?",
+      "r": []
+    },
+    {
+      "k": "free",
+      "t": "Core protection works without a subscription",
+      "s": "protects you without a subscription",
+      "y": "Protection that stops when a card expires is not protection.",
+      "q": "If we stop paying, which protections keep working?",
+      "r": []
+    },
+    {
+      "k": "login",
+      "t": "Second sign-in step on the owner account",
+      "s": "asks for a second step on the owner account",
+      "y": "Whoever holds that account holds the house.",
+      "q": "Besides our password, what does a stranger need to open our account?",
+      "r": [
+        [
+          "cis",
+          "6.3"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

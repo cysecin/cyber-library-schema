@@ -1,0 +1,112 @@
+{
+  "id": "integrators",
+  "area": "services",
+  "name": "U.S. security integrators and carriers",
+  "summary": "Resellers, integrators and carriers that supply and run security.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(b)(1)",
+      "t": "… only if the covered entity obtains satisfactory assurances, in accordance with § 164.314(a), that the business associate will appropriately safeguard the information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(f)(1)",
+      "t": "Taking reasonable steps to select and retain service providers that are capable of maintaining appropriate safeguards …"
+    },
+    {
+      "s": "glba",
+      "r": "III.D.1",
+      "t": "Exercise appropriate due diligence in selecting its service providers"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "make",
+      "t": "Certified on the products you own",
+      "s": "is certified on the products you own",
+      "y": "A wrong setup wastes the best product.",
+      "q": "How many people do you have certified on what we run?",
+      "r": []
+    },
+    {
+      "k": "run",
+      "t": "Can watch it after installing it",
+      "s": "can watch it after installing it",
+      "y": "The work starts after the installation.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "DE.AE-02"
+        ]
+      ]
+    },
+    {
+      "k": "design",
+      "t": "Plans before selling",
+      "s": "plans before selling",
+      "y": "You want fewer products, not more.",
+      "q": "What would you have us stop paying for?",
+      "r": []
+    },
+    {
+      "k": "buy",
+      "t": "Sells through the contracts you can use",
+      "s": "sells through the contracts you can use",
+      "y": "It saves months for schools and government.",
+      "q": "Which public contracts can we buy through, and until when?",
+      "r": []
+    },
+    {
+      "k": "ir",
+      "t": "Can respond to a break-in",
+      "s": "can respond to a break-in",
+      "y": "They already know your network.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "RS.MA-01"
+        ]
+      ]
+    },
+    {
+      "k": "test",
+      "t": "Tests what it installed",
+      "s": "tests what it installed",
+      "y": "Better a second firm for that one.",
+      "q": "Who tests the installation, your own people or a second firm?",
+      "r": [
+        [
+          "cis",
+          "18.2"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

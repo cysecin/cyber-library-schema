@@ -1,0 +1,170 @@
+{
+  "id": "container-k8s",
+  "area": "cloud-apps",
+  "name": "Container and Kubernetes security",
+  "summary": "Tools that check and protect containers and Kubernetes clusters.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "far",
+      "r": "(b)(1)(xii)",
+      "t": "Identify, report, and correct information and information system flaws in a timely manner."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.11.2",
+      "t": "Scan for vulnerabilities in organizational systems and applications periodically and when new vulnerabilities affecting those systems and applications are identified."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "image",
+      "t": "Finds known holes in images before they run",
+      "s": "finds known holes in images before they run",
+      "y": "Most images start with dozens of old packages.",
+      "q": "At what point are our container images scanned, and how often after that?",
+      "r": [
+        [
+          "cis",
+          "16.4"
+        ],
+        [
+          "cis",
+          "16.5"
+        ]
+      ]
+    },
+    {
+      "k": "block",
+      "t": "Stops a bad image from being deployed",
+      "s": "stops a bad image from being deployed",
+      "y": "Finding it after launch costs ten times more.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "16.12"
+        ]
+      ]
+    },
+    {
+      "k": "run",
+      "t": "Watches containers while they run",
+      "s": "watches containers while they run",
+      "y": "An attack in a container can last minutes.",
+      "q": "How fast can you stop an attack in a running container?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-09"
+        ]
+      ]
+    },
+    {
+      "k": "base",
+      "t": "Offers clean base images",
+      "s": "offers clean base images",
+      "y": "Fewer packages means fewer alerts.",
+      "q": "Which clean base images do you offer, and how fast are they fixed?",
+      "r": [
+        [
+          "cis",
+          "16.5"
+        ]
+      ]
+    },
+    {
+      "k": "set",
+      "t": "Checks the Kubernetes settings",
+      "s": "checks the Kubernetes settings",
+      "y": "The defaults are open.",
+      "q": "Against which benchmark do you check our Kubernetes settings?",
+      "r": [
+        [
+          "cis",
+          "4.1"
+        ],
+        [
+          "cis",
+          "16.7"
+        ]
+      ]
+    },
+    {
+      "k": "rank",
+      "t": "Shows which holes are really reachable",
+      "s": "shows which holes are really reachable",
+      "y": "It turns five hundred fixes into five.",
+      "q": "What tells you an attacker can reach a hole in a container image?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-05"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

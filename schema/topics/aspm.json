@@ -1,0 +1,141 @@
+{
+  "id": "aspm",
+  "area": "cloud-apps",
+  "name": "Application security platforms",
+  "summary": "Suites that bring code, open source and app testing into one place.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "one",
+      "t": "Puts every tool's findings in one list",
+      "s": "puts every tool's findings in one list",
+      "y": "Five tools report the same hole five times.",
+      "q": "Which of our scanners can you read, and how are repeats merged?",
+      "r": [
+        [
+          "cis",
+          "16.6"
+        ]
+      ]
+    },
+    {
+      "k": "rank",
+      "t": "Ranks by what an attacker can reach",
+      "s": "ranks by what an attacker can reach",
+      "y": "It decides what gets fixed this week.",
+      "q": "What proves an attacker can reach the hole at the top of your list?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-05"
+        ]
+      ]
+    },
+    {
+      "k": "owner",
+      "t": "Knows who has to fix it",
+      "s": "knows who has to fix it",
+      "y": "A finding without a name stays open.",
+      "q": "How does it know who on our side must fix a finding?",
+      "r": []
+    },
+    {
+      "k": "inv",
+      "t": "Lists every application you have",
+      "s": "lists every application you have",
+      "y": "You find the one nobody scans.",
+      "q": "How do you find an application that none of our tools scans?",
+      "r": [
+        [
+          "csf",
+          "ID.AM-02"
+        ]
+      ]
+    },
+    {
+      "k": "gate",
+      "t": "Sets rules for every team",
+      "s": "sets rules for every team",
+      "y": "One team's shortcut is everyone's hole.",
+      "q": "Who can excuse one team from a rule, and is that recorded?",
+      "r": [
+        [
+          "cis",
+          "16.1"
+        ]
+      ]
+    },
+    {
+      "k": "fix",
+      "t": "Suggests the fix",
+      "s": "suggests the fix",
+      "y": "Finding is half the job.",
+      "q": "Does it write the corrected code, or only describe the problem?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

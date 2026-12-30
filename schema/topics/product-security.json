@@ -1,0 +1,113 @@
+{
+  "id": "product-security",
+  "area": "industrial-iot",
+  "name": "Device and product security",
+  "summary": "Tools device makers use to secure firmware and embedded software.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "inside",
+      "t": "Shows what is inside your firmware",
+      "s": "shows what is inside your firmware",
+      "y": "You ship parts you never wrote.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "ID.RA-09"
+        ]
+      ]
+    },
+    {
+      "k": "new",
+      "t": "Watches for new holes in products already sold",
+      "s": "watches for new holes in products already sold",
+      "y": "The product is in the field for fifteen years.",
+      "q": "For how many years after we sell a device do you watch for new holes?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-01"
+        ]
+      ]
+    },
+    {
+      "k": "sbom",
+      "t": "Writes the parts list buyers and regulators ask for (SBOM)",
+      "s": "writes the parts list buyers and regulators ask for (SBOM)",
+      "y": "FDA asks for one with every new connected medical device.",
+      "q": "What would the parts list miss if we only have the firmware?",
+      "r": []
+    },
+    {
+      "k": "id",
+      "t": "Gives each device its own identity",
+      "s": "gives each device its own identity",
+      "y": "One shared key opens every unit you ever sold.",
+      "q": "When does each unit get its own key, and who keeps a copy?",
+      "r": [
+        [
+          "csf",
+          "PR.AA-01"
+        ]
+      ]
+    },
+    {
+      "k": "shield",
+      "t": "Protects the device while it runs",
+      "s": "protects the device while it runs",
+      "y": "Updates take months to reach the field.",
+      "q": "How much memory and speed does the protection cost the device?",
+      "r": []
+    },
+    {
+      "k": "build",
+      "t": "Fits in the way you build",
+      "s": "fits in the way you build",
+      "y": "If it slows the release, it gets skipped.",
+      "q": "How many minutes does it add to each build?",
+      "r": []
+    },
+    {
+      "k": "rule",
+      "t": "Follows your industry's rule (FDA 524B, ISO/SAE 21434, IEC 62443)",
+      "s": "follows your industry's rule (FDA 524B, ISO/SAE 21434, IEC 62443)",
+      "y": "You can't sell without it.",
+      "q": "Which documents for our regulator does it write, and which are left to us?",
+      "r": [
+        [
+          "fda524b",
+          ""
+        ],
+        [
+          "iec62443",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

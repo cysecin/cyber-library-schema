@@ -1,0 +1,96 @@
+{
+  "id": "security-audit",
+  "area": "services",
+  "name": "Security auditors",
+  "summary": "Firms that sign the reports your customers ask for: SOC 2, ISO 27001, PCI.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "ftc",
+      "r": "314.4(f)(3)",
+      "t": "Periodically assessing your service providers based on the risk they present and the continued adequacy of their safeguards."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.3",
+      "t": "Regularly test the key controls, systems and procedures of the information security program."
+    },
+    {
+      "s": "ny",
+      "r": "500.11(a)(4)",
+      "t": "periodic assessment of such third-party service providers based on the risk they present and the continued adequacy of their cybersecurity practices."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "sign",
+      "t": "May sign the report you need (SOC 2, ISO 27001, PCI)",
+      "s": "may sign the report you need (SOC 2, ISO 27001, PCI)",
+      "y": "Each report can only be signed by certain firms.",
+      "q": "Are you the firm that signs, and may we see your last peer review?",
+      "r": []
+    },
+    {
+      "k": "many",
+      "t": "Checks several standards in one audit",
+      "s": "checks several standards in one audit",
+      "y": "Most of them ask for the same proof. Show it once.",
+      "q": "Which of our standards can you test from one set of evidence?",
+      "r": []
+    },
+    {
+      "k": "apart",
+      "t": "Doesn't audit what it helped build",
+      "s": "doesn't audit what it helped build",
+      "y": "A firm that checks its own work proves nothing to your customer.",
+      "q": "Which of your services would stop you from being our auditor?",
+      "r": []
+    },
+    {
+      "k": "done",
+      "t": "Says how many audits it does",
+      "s": "says how many audits it does",
+      "y": "You want people who have seen a company like yours.",
+      "q": "How many companies our size did you audit this year?",
+      "r": []
+    },
+    {
+      "k": "when",
+      "t": "Says how long it takes",
+      "s": "says how long it takes",
+      "y": "A customer is usually waiting for this paper.",
+      "q": "When would the report be in our hands?",
+      "r": []
+    },
+    {
+      "k": "ready",
+      "t": "Checks you before the real audit",
+      "s": "checks you before the real audit",
+      "y": "Better to fail in private.",
+      "q": "What does the practice audit cost, and what do we get in writing?",
+      "r": []
+    },
+    {
+      "k": "tools",
+      "t": "Works with the compliance software you use",
+      "s": "works with the compliance software you use",
+      "y": "You already collected the proof once.",
+      "q": "Can you read our evidence where it is today?",
+      "r": []
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

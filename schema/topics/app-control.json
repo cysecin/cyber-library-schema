@@ -1,0 +1,206 @@
+{
+  "id": "app-control",
+  "area": "devices",
+  "name": "Application control and hardening",
+  "summary": "Tools that let only approved software run and lock down what it may do.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(5)(ii)(B)",
+      "t": "Procedures for guarding against, detecting, and reporting malicious software."
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(ii)",
+      "t": "Limit information system access to the types of transactions and functions that authorized users are permitted to execute."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.1.5",
+      "t": "Employ the principle of least privilege, including for specific security functions and privileged accounts."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "allow",
+      "t": "Runs only software you approved",
+      "s": "runs only software you approved",
+      "y": "Ransomware is a program too. If it isn't on the list, it doesn't run.",
+      "q": "What happens when someone opens a program we never approved?",
+      "r": [
+        [
+          "cis",
+          "2.5"
+        ],
+        [
+          "csf",
+          "PR.PS-05"
+        ]
+      ]
+    },
+    {
+      "k": "admin",
+      "t": "Takes away standing administrator rights",
+      "s": "takes away standing administrator rights",
+      "y": "With administrator rights an attacker can switch the protection off.",
+      "q": "Can someone get rights for one program, for one hour?",
+      "r": [
+        [
+          "cis",
+          "5.4"
+        ],
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "ask",
+      "t": "Handles exceptions in minutes",
+      "s": "handles exceptions in minutes",
+      "y": "If approval takes a day, people will ask to turn it off.",
+      "q": "Who approves at night, you or us?",
+      "r": []
+    },
+    {
+      "k": "learn",
+      "t": "Learns what you run before it blocks",
+      "s": "learns what you run before it blocks",
+      "y": "A list written by hand is wrong on the first day.",
+      "q": "How long is the learning period for a company our size?",
+      "r": []
+    },
+    {
+      "k": "scripts",
+      "t": "Limits scripts and what allowed programs can do",
+      "s": "limits scripts and what allowed programs can do",
+      "y": "Attackers use tools that are already on the machine.",
+      "q": "What can we stop an approved program from doing, scripts included?",
+      "r": [
+        [
+          "cis",
+          "2.7"
+        ],
+        [
+          "cis",
+          "2.6"
+        ]
+      ]
+    },
+    {
+      "k": "usb",
+      "t": "Controls USB drives",
+      "s": "controls USB drives",
+      "y": "Drives carry unapproved programs in.",
+      "q": "When an unknown USB drive is plugged in, what still opens?",
+      "r": [
+        [
+          "cis",
+          "10.3"
+        ]
+      ]
+    },
+    {
+      "k": "old",
+      "t": "Covers servers and old Windows",
+      "s": "covers servers and old Windows",
+      "y": "A machine that can't be updated needs this more than any other.",
+      "q": "Which of our oldest servers and computers can you cover, and until when?",
+      "r": [
+        [
+          "cis",
+          "2.2"
+        ]
+      ]
+    },
+    {
+      "k": "log",
+      "t": "Keeps a record of what ran",
+      "s": "keeps a record of what ran",
+      "y": "It shows what was tried, not only what was stopped.",
+      "q": "How far back can we look up what ran on each computer?",
+      "r": [
+        [
+          "cis",
+          "8.8"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

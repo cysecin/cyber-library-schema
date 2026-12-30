@@ -1,0 +1,203 @@
+{
+  "id": "dspm",
+  "area": "data-email",
+  "name": "Data security posture",
+  "summary": "Tools that find where sensitive data sits and who can reach it.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(1)(ii)(A)",
+      "t": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(2)",
+      "t": "Identify and manage the data, personnel, devices, systems, and facilities that enable you to achieve business purposes …"
+    },
+    {
+      "s": "glba",
+      "r": "III.B.3",
+      "t": "Assess the sufficiency of policies, procedures, customer information systems, and other arrangements in place to control risks."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.1.2",
+      "t": "Limit system access to the types of transactions and functions that authorized users are permitted to execute."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "find",
+      "t": "Finds sensitive data you forgot you had",
+      "s": "finds sensitive data you forgot you had",
+      "y": "Old copies are what gets stolen.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "3.2"
+        ],
+        [
+          "csf",
+          "ID.AM-07"
+        ]
+      ]
+    },
+    {
+      "k": "who",
+      "t": "Shows who can open it",
+      "s": "shows who can open it",
+      "y": "Usually far more people than you think.",
+      "q": "Do you list everyone who can open a file, or only people named on it?",
+      "r": [
+        [
+          "cis",
+          "3.3"
+        ],
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "fix",
+      "t": "Closes the open ones",
+      "s": "closes the open ones",
+      "y": "A list of open folders helps nobody.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "PR.DS-01"
+        ]
+      ]
+    },
+    {
+      "k": "both",
+      "t": "Covers your own servers as well as the cloud",
+      "s": "covers your own servers as well as the cloud",
+      "y": "Half of it never moved.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "ai",
+      "t": "Shows what your AI tools can reach",
+      "s": "shows what your AI tools can reach",
+      "y": "An assistant can read everything its user can.",
+      "q": "For which AI assistants can you show every file they can open?",
+      "r": []
+    },
+    {
+      "k": "stay",
+      "t": "Your data stays with you while it is scanned",
+      "s": "leaves your data with you while it scans",
+      "y": "You don't want a second copy at the maker.",
+      "q": "What leaves our systems during a scan, even samples or file names?",
+      "r": [
+        [
+          "csf",
+          "PR.DS-10"
+        ]
+      ]
+    },
+    {
+      "k": "clean",
+      "t": "Finds data you should delete",
+      "s": "finds data you should delete",
+      "y": "What you don't keep can't leak.",
+      "q": "How do you decide which data to delete, and who says yes?",
+      "r": [
+        [
+          "cis",
+          "3.5"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xgoogle",
+      "t": "Works with Google Workspace",
+      "s": "works with Google Workspace",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Google Workspace edition does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

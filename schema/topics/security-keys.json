@@ -1,0 +1,137 @@
+{
+  "id": "security-keys",
+  "area": "identity",
+  "name": "Security keys and tokens",
+  "summary": "Hardware keys, smart cards and tokens used to sign in.",
+  "audience_sizes": [
+    "H",
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(d)",
+      "t": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(5)",
+      "t": "Implement multi-factor authentication for any individual accessing any information system …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(vi)",
+      "t": "Authenticate (or verify) the identities of those users, processes, or devices, as a prerequisite to allowing access to organizational information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.5.3",
+      "t": "Use multifactor authentication for local and network access to privileged accounts and for network access to non-privileged accounts."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "fido",
+      "t": "Works as a passkey or security key (FIDO2)",
+      "s": "works as a passkey or security key (FIDO2)",
+      "y": "It is the one kind of second step a fake page can't steal.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "6.3"
+        ],
+        [
+          "cis",
+          "6.5"
+        ],
+        [
+          "csf",
+          "PR.AA-03"
+        ]
+      ]
+    },
+    {
+      "k": "fit",
+      "t": "Fits your phone and your computer (USB-C, NFC)",
+      "s": "fits your phone and your computer (USB-C, NFC)",
+      "y": "A key that doesn't fit the phone stays in a drawer.",
+      "q": "Which one key works with all our phones and computers?",
+      "r": []
+    },
+    {
+      "k": "finger",
+      "t": "Can require a fingerprint",
+      "s": "can require a fingerprint",
+      "y": "A found key is then useless.",
+      "q": "Which models read a fingerprint, and what do we use if it fails?",
+      "r": []
+    },
+    {
+      "k": "card",
+      "t": "Works as a smart card for government and older systems",
+      "s": "works as a smart card for government and older systems",
+      "y": "Federal sites and many older systems still ask for one.",
+      "q": "",
+      "r": [
+        [
+          "fips201",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "fips",
+      "t": "Validated for government use (FIPS 140)",
+      "s": "is validated for government use (FIPS 140)",
+      "y": "Contracts with the government often name it.",
+      "q": "What is the FIPS 140 certificate number of this exact model?",
+      "r": [
+        [
+          "fips1403",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "made",
+      "t": "Says where it is made",
+      "s": "says where it is made",
+      "y": "You are trusting the chip.",
+      "q": "In which country are the chip and the key made?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-09"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "bot-fraud",
+  "area": "cloud-apps",
+  "name": "Bot and account takeover defense",
+  "summary": "Protection against automated abuse, scraping and stolen-password logins.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "ato",
+      "t": "Stops stolen passwords being tried on your site",
+      "s": "stops stolen passwords being tried on your site",
+      "y": "Your customers reuse passwords.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "DE.CM-09"
+        ]
+      ]
+    },
+    {
+      "k": "easy",
+      "t": "Rarely bothers real people",
+      "s": "rarely bothers real people",
+      "y": "Every puzzle loses customers.",
+      "q": "What share of our real visitors will see a challenge?",
+      "r": []
+    },
+    {
+      "k": "app",
+      "t": "Covers your phone app and APIs",
+      "s": "covers your phone app and APIs",
+      "y": "Bots go where nobody looks.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "ai",
+      "t": "Controls AI crawlers and agents",
+      "s": "controls AI crawlers and agents",
+      "y": "You decide who may copy your pages.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "good",
+      "t": "Lets good bots in",
+      "s": "lets good bots in",
+      "y": "You still want to be found on Google.",
+      "q": "Which good bots are let in by default, and who keeps the list?",
+      "r": []
+    },
+    {
+      "k": "page",
+      "t": "Watches scripts on the payment page",
+      "s": "watches scripts on the payment page",
+      "y": "Card thieves hide in someone else's script.",
+      "q": "How fast do we learn that a script on our payment page changed?",
+      "r": [
+        [
+          "pci",
+          "6.4.3"
+        ],
+        [
+          "pci",
+          "11.6.1"
+        ]
+      ]
+    },
+    {
+      "k": "help",
+      "t": "Has people who help during an attack",
+      "s": "has people who help during an attack",
+      "y": "A big sale is a bad time to learn the tool.",
+      "q": "During an attack, who do we call, and does it cost extra?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

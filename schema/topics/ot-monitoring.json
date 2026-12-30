@@ -1,0 +1,154 @@
+{
+  "id": "ot-monitoring",
+  "area": "industrial-iot",
+  "name": "OT and industrial network monitoring",
+  "summary": "Tools that watch industrial networks and controllers.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "awia",
+      "r": "Risk and resilience assessment",
+      "t": "Each community water system serving more than 3,300 persons must review its RRA at least once every five years …"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "list",
+      "t": "Lists every controller and machine without stopping one",
+      "s": "lists every controller and machine without stopping one",
+      "y": "A wrong scan can stop a line.",
+      "q": "Has it ever stopped a device like ours? Which one?",
+      "r": [
+        [
+          "csf",
+          "ID.AM-01"
+        ]
+      ]
+    },
+    {
+      "k": "proto",
+      "t": "Understands the protocols on your floor",
+      "s": "understands the protocols on your floor",
+      "y": "If it can't read them, it only sees noise.",
+      "q": "Send us the list for our controllers, by maker and model.",
+      "r": []
+    },
+    {
+      "k": "detect",
+      "t": "Notices a strange command or a new device",
+      "s": "notices a strange command or a new device",
+      "y": "The first sign is often a small change in a program.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "DE.CM-01"
+        ]
+      ]
+    },
+    {
+      "k": "vuln",
+      "t": "Tells you which weakness matters and what to do if you can't update",
+      "s": "tells you which weakness matters and what to do if you can't update",
+      "y": "Most plants can update once a year, if that.",
+      "q": "What do you tell us to do with a controller we can't update?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-01"
+        ]
+      ]
+    },
+    {
+      "k": "local",
+      "t": "Works without the internet",
+      "s": "works without the internet",
+      "y": "Many plants keep the floor offline, and should.",
+      "q": "With no internet, what stops working, and how do updates arrive?",
+      "r": []
+    },
+    {
+      "k": "team",
+      "t": "Has people who study attacks on industry",
+      "s": "has people who study attacks on industry",
+      "y": "An office analyst may not know what a valve does.",
+      "q": "How many of your analysts have worked inside a plant?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-02"
+        ]
+      ]
+    },
+    {
+      "k": "std",
+      "t": "Maps to your rules (IEC 62443, NERC CIP)",
+      "s": "maps to your rules (IEC 62443, NERC CIP)",
+      "y": "Auditors ask in those words.",
+      "q": "Which IEC 62443 or NERC CIP requirements do your reports answer?",
+      "r": [
+        [
+          "iec62443",
+          ""
+        ],
+        [
+          "nerccip",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

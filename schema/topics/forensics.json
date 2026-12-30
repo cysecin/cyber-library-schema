@@ -1,0 +1,153 @@
+{
+  "id": "forensics",
+  "area": "detect-respond",
+  "name": "Forensics and incident response tools",
+  "summary": "Software used to investigate and contain an incident.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(6)(ii)",
+      "t": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(h)",
+      "t": "Establish a written incident response plan designed to promptly respond to, and recover from, any security event …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.g",
+      "t": "Response programs that specify actions to be taken when the national bank or Federal savings association suspects or detects that unauthorized individuals have gained access …"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.6.1",
+      "t": "Establish an operational incident-handling capability for organizational systems that includes preparation, detection, analysis, containment, recovery, and user response activities."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "collect",
+      "t": "Collects evidence from many machines at once",
+      "s": "collects evidence from many machines at once",
+      "y": "The first hours decide what can be proved.",
+      "q": "How many machines can you collect evidence from at once, and how fast?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-07"
+        ]
+      ]
+    },
+    {
+      "k": "chain",
+      "t": "Keeps evidence usable in court",
+      "s": "keeps evidence usable in court",
+      "y": "Lawyers will ask how it was kept.",
+      "q": "How do you prove nobody changed a file after you collected it?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-06"
+        ],
+        [
+          "csf",
+          "RS.AN-07"
+        ]
+      ]
+    },
+    {
+      "k": "time",
+      "t": "Shows what happened, in order",
+      "s": "shows what happened, in order",
+      "y": "You need the first moment, not the last.",
+      "q": "From which sources do you build the timeline, and how far back?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-03"
+        ]
+      ]
+    },
+    {
+      "k": "phone",
+      "t": "Covers phones and cloud accounts",
+      "s": "covers phones and cloud accounts",
+      "y": "Half the evidence is there now.",
+      "q": "Which phones and cloud accounts can't you get evidence from?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-03"
+        ]
+      ]
+    },
+    {
+      "k": "case",
+      "t": "Keeps the whole case in one place",
+      "s": "keeps the whole case in one place",
+      "y": "You will write a report from it.",
+      "q": "What goes into the final report without us copying it by hand?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-06"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "sase",
+  "area": "networks",
+  "name": "SASE and SSE",
+  "summary": "Cloud-delivered access and web security for people working anywhere.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(e)(1)",
+      "t": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(1)(ii)",
+      "t": "Limit authorized users' access only to customer information that they need to perform their duties and functions …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(x)",
+      "t": "Monitor, control, and protect organizational communications … at the external boundaries and key internal boundaries of the information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.1",
+      "t": "Monitor, control, and protect communications (i.e., information transmitted or received by organizational systems) at the external boundaries and key internal boundaries of organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "web",
+      "t": "Filters the web for everyone, everywhere",
+      "s": "filters the web for everyone, everywhere",
+      "y": "The office firewall no longer sees half your staff.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "9.3"
+        ]
+      ]
+    },
+    {
+      "k": "ztna",
+      "t": "Opens one application at a time",
+      "s": "opens one application at a time",
+      "y": "This is what replaces the VPN.",
+      "q": "Which of our applications would still need full network access?",
+      "r": [
+        [
+          "cis",
+          "13.5"
+        ],
+        [
+          "csf",
+          "PR.IR-01"
+        ]
+      ]
+    },
+    {
+      "k": "data",
+      "t": "Stops company data leaving to cloud apps",
+      "s": "stops company data leaving to cloud apps",
+      "y": "Files leave through personal cloud storage more than by email.",
+      "q": "How do you tell our cloud storage from someone's personal account?",
+      "r": [
+        [
+          "cis",
+          "3.13"
+        ]
+      ]
+    },
+    {
+      "k": "branch",
+      "t": "Connects branches as well as people",
+      "s": "connects branches as well as people",
+      "y": "One maker for both means one bill and one set of rules.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "12.2"
+        ]
+      ]
+    },
+    {
+      "k": "near",
+      "t": "Has service points near your people",
+      "s": "has service points near your people",
+      "y": "A far service point makes every page slow.",
+      "q": "Which of your service points would each of our offices use?",
+      "r": []
+    },
+    {
+      "k": "sla",
+      "t": "Publishes its uptime and speed promise",
+      "s": "publishes its uptime and speed promise",
+      "y": "All your traffic goes through it, so its bad day is yours.",
+      "q": "What do we get back when you miss it?",
+      "r": []
+    },
+    {
+      "k": "health",
+      "t": "Checks the device first",
+      "s": "checks the device first",
+      "y": "The right person on an infected laptop is still a risk.",
+      "q": "What do you check on a laptop first, and when do you check again?",
+      "r": [
+        [
+          "cis",
+          "13.5"
+        ]
+      ]
+    },
+    {
+      "k": "ai",
+      "t": "Controls what staff put into AI tools",
+      "s": "controls what staff put into AI tools",
+      "y": "Staff paste contracts and code into chat tools.",
+      "q": "Which AI tools can staff use while our files stay out of them?",
+      "r": []
+    },
+    {
+      "k": "pqc",
+      "t": "Post-quantum key exchange (ML-KEM)",
+      "s": "uses a post-quantum key exchange",
+      "y": "Traffic recorded today can be opened later.",
+      "q": "Is ML-KEM (FIPS 203) on by default between our people and your service points?",
+      "r": [
+        [
+          "fips203",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

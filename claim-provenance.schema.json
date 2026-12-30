@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.cysecin.com/schemas/claim-provenance.schema.json",
+  "title": "CysecIn Verifiable Vendor Spec-Sheet Claim",
+  "type": "object",
+  "required": [
+    "criterion_key",
+    "status",
+    "source_url",
+    "verified_date"
+  ],
+  "properties": {
+    "criterion_key": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "partly",
+        "no",
+        "not_stated"
+      ]
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "quote": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "verified_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

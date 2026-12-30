@@ -1,0 +1,123 @@
+{
+  "id": "consultancies",
+  "area": "services",
+  "name": "Global security service providers and consultancies",
+  "summary": "Large firms that advise on, build and run security programs.",
+  "audience_sizes": [
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(b)(1)",
+      "t": "… only if the covered entity obtains satisfactory assurances, in accordance with § 164.314(a), that the business associate will appropriately safeguard the information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(f)(1)",
+      "t": "Taking reasonable steps to select and retain service providers that are capable of maintaining appropriate safeguards …"
+    },
+    {
+      "s": "glba",
+      "r": "III.D.1",
+      "t": "Exercise appropriate due diligence in selecting its service providers"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "run",
+      "t": "Can run it, not only advise",
+      "s": "can run it, not only advise",
+      "y": "A plan without hands stays on paper.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "where",
+      "t": "Has people where you work",
+      "s": "has people where you work",
+      "y": "Rules change at every border.",
+      "q": "In which of our locations do you have your own people?",
+      "r": []
+    },
+    {
+      "k": "who",
+      "t": "Says who will do the work",
+      "s": "says who will do the work",
+      "y": "The partner who sells is not the one who comes.",
+      "q": "Which named people will be on our project, and for how much of their time?",
+      "r": [
+        [
+          "csf",
+          "GV.RR-02"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "t": "Free to recommend any product",
+      "s": "is free to recommend any product",
+      "y": "Some earn more when you buy from a partner.",
+      "q": "What do you earn if we buy the product you recommend?",
+      "r": []
+    },
+    {
+      "k": "deep",
+      "t": "Covers cloud, sign-in and plant",
+      "s": "covers cloud, sign-in and plant",
+      "y": "One gap needs another contract.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "ir",
+      "t": "Can respond to a break-in",
+      "s": "can respond to a break-in",
+      "y": "They already know your systems.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "RS.MA-01"
+        ]
+      ]
+    },
+    {
+      "k": "pqc",
+      "t": "Has done post-quantum work",
+      "s": "has done post-quantum work",
+      "y": "It is a job of years, so experience matters.",
+      "q": "How many post-quantum projects have you finished, and for what kind of client?",
+      "r": [
+        [
+          "fips203",
+          ""
+        ],
+        [
+          "fips204",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

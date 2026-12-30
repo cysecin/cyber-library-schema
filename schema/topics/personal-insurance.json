@@ -1,0 +1,88 @@
+{
+  "id": "personal-insurance",
+  "area": "risk-people",
+  "name": "Personal cyber insurance",
+  "summary": "Cover for families against online fraud, extortion and identity theft.",
+  "audience_sizes": [
+    "H"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "scam",
+      "t": "Pays when you are tricked into sending money",
+      "s": "pays when you are tricked into sending money",
+      "y": "It is the most common loss, and many policies leave it out.",
+      "q": "Does it pay if I made the transfer myself?",
+      "r": []
+    },
+    {
+      "k": "id",
+      "t": "Pays and helps after identity theft",
+      "s": "pays and helps after identity theft",
+      "y": "The money is one part. The hours are the other.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "ransom",
+      "t": "Covers locked computers and photos",
+      "s": "covers locked computers and photos",
+      "y": "Someone cleans the computer and tries to bring the files back.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "help",
+      "t": "Has someone to call day and night",
+      "s": "has someone to call day and night",
+      "y": "It never happens at noon.",
+      "q": "Who answers if we call on a Sunday night?",
+      "r": []
+    },
+    {
+      "k": "kids",
+      "t": "Covers bullying and children's accounts",
+      "s": "covers bullying and children's accounts",
+      "y": "It pays for help, and sometimes for a move of school.",
+      "q": "What do you pay if our child is bullied online or loses an account?",
+      "r": []
+    },
+    {
+      "k": "limit",
+      "t": "The limit fits your savings",
+      "s": "has a limit that fits your savings",
+      "y": "A small add-on may stop at twenty-five thousand dollars.",
+      "q": "What is the limit for each kind of loss, not only the total?",
+      "r": []
+    },
+    {
+      "k": "buy",
+      "t": "You can buy it alone",
+      "s": "can be bought alone",
+      "y": "If you like your home insurer, you don't have to change.",
+      "q": "Do we need your home policy, or can we buy this alone?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

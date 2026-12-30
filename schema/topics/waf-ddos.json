@@ -1,0 +1,193 @@
+{
+  "id": "waf-ddos",
+  "area": "cloud-apps",
+  "name": "Web application firewall and DDoS protection",
+  "summary": "Protection for websites and APIs against attacks and floods of traffic.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(x)",
+      "t": "Monitor, control, and protect organizational communications … at the external boundaries and key internal boundaries of the information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.1",
+      "t": "Monitor, control, and protect communications (i.e., information transmitted or received by organizational systems) at the external boundaries and key internal boundaries of organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "owasp",
+      "t": "Blocks the common website attacks (OWASP Top 10)",
+      "s": "blocks the common website attacks (OWASP Top 10)",
+      "y": "Your website is attacked every day by programs, not people.",
+      "q": "",
+      "r": [
+        [
+          "owasptop10",
+          ""
+        ],
+        [
+          "cis",
+          "13.10"
+        ]
+      ]
+    },
+    {
+      "k": "ddos",
+      "t": "Keeps the site up during a flood attack",
+      "s": "keeps the site up during a flood attack",
+      "y": "A flood can be rented for the price of lunch.",
+      "q": "What do we pay for traffic during an attack?",
+      "r": [
+        [
+          "csf",
+          "PR.IR-04"
+        ]
+      ]
+    },
+    {
+      "k": "bots",
+      "t": "Tells people from bots",
+      "s": "tells people from bots",
+      "y": "Bots test stolen passwords on your customers.",
+      "q": "How often do you mistake a customer for a bot?",
+      "r": []
+    },
+    {
+      "k": "api",
+      "t": "Protects your APIs as well",
+      "s": "protects your APIs as well",
+      "y": "Your app talks to an API that nobody watches.",
+      "q": "Is API protection in this price, and how do you find our APIs?",
+      "r": [
+        [
+          "cis",
+          "13.10"
+        ]
+      ]
+    },
+    {
+      "k": "watch",
+      "t": "Has people who tune it for you",
+      "s": "has people who tune it for you",
+      "y": "A badly set one blocks customers.",
+      "q": "Who tunes the rules when a real customer gets blocked, you or us?",
+      "r": []
+    },
+    {
+      "k": "quick",
+      "t": "Goes live with a DNS change",
+      "s": "goes live with a DNS change",
+      "y": "No appliance, no code change.",
+      "q": "Besides the DNS change, what do we have to do?",
+      "r": []
+    },
+    {
+      "k": "sla",
+      "t": "Promises how fast it stops an attack",
+      "s": "promises how fast it stops an attack",
+      "y": "Ten minutes down on a sale day has a price.",
+      "q": "How many seconds until you stop an attack, and what if you're late?",
+      "r": [
+        [
+          "cis",
+          "15.4"
+        ]
+      ]
+    },
+    {
+      "k": "pqc",
+      "t": "Post-quantum encryption to your visitors (ML-KEM)",
+      "s": "offers post-quantum encryption to your visitors",
+      "y": "Browsers already ask for it. Your site has to answer.",
+      "q": "Is ML-KEM (X25519MLKEM768) on by default, to the browser and to our server?",
+      "r": [
+        [
+          "fips203",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

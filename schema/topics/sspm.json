@@ -1,0 +1,179 @@
+{
+  "id": "sspm",
+  "area": "cloud-apps",
+  "name": "SaaS security posture",
+  "summary": "Tools that check the security settings of the SaaS apps a company uses.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(1)(ii)(A)",
+      "t": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(iii)",
+      "t": "Verify and control/limit connections to and use of external information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.1.20",
+      "t": "Verify and control/limit connections to and use of external systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "set",
+      "t": "Finds risky settings in your cloud apps",
+      "s": "finds risky settings in your cloud apps",
+      "y": "One public sharing link is enough.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "4.1"
+        ]
+      ]
+    },
+    {
+      "k": "third",
+      "t": "Finds outside apps connected to yours",
+      "s": "finds outside apps connected to yours",
+      "y": "A small add-on can read all your mail.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "15.1"
+        ],
+        [
+          "csf",
+          "GV.SC-07"
+        ]
+      ]
+    },
+    {
+      "k": "rights",
+      "t": "Shows who has too much access",
+      "s": "shows who has too much access",
+      "y": "Old administrators stay administrators.",
+      "q": "What makes you say someone has too much access?",
+      "r": [
+        [
+          "cis",
+          "6.8"
+        ]
+      ]
+    },
+    {
+      "k": "drift",
+      "t": "Warns when a setting changes",
+      "s": "warns when a setting changes",
+      "y": "Safe today, open tomorrow.",
+      "q": "How soon do we hear that a setting changed, and who did it?",
+      "r": [
+        [
+          "csf",
+          "PR.PS-01"
+        ]
+      ]
+    },
+    {
+      "k": "shadow",
+      "t": "Finds apps nobody told you about",
+      "s": "finds apps nobody told you about",
+      "y": "Staff sign up with a work address every week.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "2.3"
+        ]
+      ]
+    },
+    {
+      "k": "act",
+      "t": "Detects a stolen account in those apps",
+      "s": "detects a stolen account in those apps",
+      "y": "Attackers now go straight to the cloud app.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "DE.CM-06"
+        ]
+      ]
+    },
+    {
+      "k": "apps",
+      "t": "Covers the apps you use",
+      "s": "covers the apps you use",
+      "y": "Ask for your list, not theirs.",
+      "q": "Which of our ten most used apps do you cover fully?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xgoogle",
+      "t": "Works with Google Workspace",
+      "s": "works with Google Workspace",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Google Workspace edition does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

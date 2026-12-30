@@ -1,0 +1,138 @@
+{
+  "id": "virtual-ciso",
+  "area": "services",
+  "name": "Virtual CISO",
+  "summary": "A security leader for part of the week, for companies without one.",
+  "audience_sizes": [
+    "S",
+    "M"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(2)",
+      "t": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(a)",
+      "t": "Designate a qualified individual responsible for overseeing and implementing your information security program and enforcing your information security program …"
+    },
+    {
+      "s": "glba",
+      "r": "III.A.1",
+      "t": "Approve the national bank's or Federal savings association's written information security program"
+    },
+    {
+      "s": "ny",
+      "r": "500.4(a)",
+      "t": "Each covered entity shall designate a CISO."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "who",
+      "t": "One named person, with a record",
+      "s": "gives you one named person, with a record",
+      "y": "You are hiring judgment.",
+      "q": "Who is the person, and how many clients do they have?",
+      "r": [
+        [
+          "csf",
+          "GV.RR-02"
+        ]
+      ]
+    },
+    {
+      "k": "plan",
+      "t": "Leaves you a plan with dates and costs",
+      "s": "leaves you a plan with dates and costs",
+      "y": "A list of problems isn't a plan.",
+      "q": "What will we have in our hands after 90 days?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-06"
+        ]
+      ]
+    },
+    {
+      "k": "rules",
+      "t": "Has taken companies like yours through the audit",
+      "s": "has taken companies like yours through the audit",
+      "y": "The second time is faster than the first.",
+      "q": "Which audits did companies like ours pass with you last year?",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "board",
+      "t": "Speaks to your board and customers",
+      "s": "speaks to your board and customers",
+      "y": "Big customers want to talk to a person.",
+      "q": "How many board meetings and customer calls are in the price?",
+      "r": [
+        [
+          "csf",
+          "GV.OV-01"
+        ]
+      ]
+    },
+    {
+      "k": "free",
+      "t": "Doesn't earn from what it recommends",
+      "s": "doesn't earn from what it recommends",
+      "y": "You want to know who pays them.",
+      "q": "What do you earn if we buy what you recommend?",
+      "r": []
+    },
+    {
+      "k": "do",
+      "t": "Can also do the work",
+      "s": "can also do the work",
+      "y": "Small teams need hands, not only slides.",
+      "q": "Who does the work in the plan, and what does your time cost?",
+      "r": []
+    },
+    {
+      "k": "soon",
+      "t": "Can start within weeks",
+      "s": "can start within weeks",
+      "y": "You usually look for one because something is due.",
+      "q": "On what date can this person start?",
+      "r": []
+    },
+    {
+      "k": "out",
+      "t": "Easy to leave",
+      "s": "is easy to leave",
+      "y": "If it works, you will stay anyway.",
+      "q": "How much notice do we give to leave, and what do we keep?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "nac",
+  "area": "networks",
+  "name": "Network access control",
+  "summary": "Tools that decide which devices may join the network.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(a)(1)",
+      "t": "… allow access only to those persons or software programs that have been granted access rights …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(1)(ii)",
+      "t": "Limit authorized users' access only to customer information that they need to perform their duties and functions …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(i)",
+      "t": "Limit information system access to authorized users, processes acting on behalf of authorized users, or devices (including other information systems)."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.1.1",
+      "t": "Limit system access to authorized users, processes acting on behalf of authorized users, and devices (including other systems)."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "who",
+      "t": "Checks every user and device before it connects",
+      "s": "checks every user and device before it connects",
+      "y": "A network plug in the lobby should give nothing to a stranger.",
+      "q": "If a stranger plugs into our lobby wall, what can they reach?",
+      "r": [
+        [
+          "cis",
+          "13.9"
+        ],
+        [
+          "cis",
+          "12.5"
+        ]
+      ]
+    },
+    {
+      "k": "see",
+      "t": "Identifies printers, cameras and unknown devices",
+      "s": "identifies printers, cameras and unknown devices",
+      "y": "You decide what to do with a device only once you know what it is.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "1.3"
+        ],
+        [
+          "csf",
+          "ID.AM-01"
+        ]
+      ]
+    },
+    {
+      "k": "mixed",
+      "t": "Works with the switches and Wi-Fi you own",
+      "s": "works with the switches and Wi-Fi you own",
+      "y": "Replacing the network to add this doubles the bill.",
+      "q": "Which of our switch models are not supported?",
+      "r": []
+    },
+    {
+      "k": "put",
+      "t": "Puts each device in the right network",
+      "s": "puts each device in the right network",
+      "y": "A camera needs its recorder and nothing else.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "12.2"
+        ],
+        [
+          "cis",
+          "13.4"
+        ]
+      ]
+    },
+    {
+      "k": "health",
+      "t": "Checks the device is healthy first",
+      "s": "checks the device is healthy first",
+      "y": "An unpatched laptop should reach the update server, not the files.",
+      "q": "What must a laptop pass before it connects, and what if it fails?",
+      "r": [
+        [
+          "cis",
+          "13.5"
+        ]
+      ]
+    },
+    {
+      "k": "cut",
+      "t": "Cuts off a device another tool flags",
+      "s": "cuts off a device another tool flags",
+      "y": "The alert is useless if the device stays connected.",
+      "q": "Which of our security tools can order a device cut off?",
+      "r": [
+        [
+          "csf",
+          "RS.MI-01"
+        ]
+      ]
+    },
+    {
+      "k": "guest",
+      "t": "Handles visitors and personal devices",
+      "s": "handles visitors and personal devices",
+      "y": "Visitors will ask for Wi-Fi on the first day.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "12.2"
+        ]
+      ]
+    },
+    {
+      "k": "noserver",
+      "t": "No servers for you to run",
+      "s": "leaves you no servers to run",
+      "y": "A small network team can't look after one more server.",
+      "q": "Is there any server we must run ourselves, and who updates it?",
+      "r": []
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

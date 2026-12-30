@@ -1,0 +1,187 @@
+{
+  "id": "dns-web",
+  "area": "networks",
+  "name": "DNS and web filtering",
+  "summary": "Filters that block dangerous sites and domains before a connection is made.",
+  "audience_sizes": [
+    "H",
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(5)(ii)(B)",
+      "t": "Procedures for guarding against, detecting, and reporting malicious software."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(xiii)",
+      "t": "Provide protection from malicious code at appropriate locations within organizational information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.2",
+      "t": "Provide protection from malicious code at designated locations within organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "block",
+      "t": "Blocks harmful sites before they load",
+      "s": "blocks harmful sites before they load",
+      "y": "The lookup comes before the click, so this stops it early.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "9.2"
+        ]
+      ]
+    },
+    {
+      "k": "away",
+      "t": "Protects laptops outside the office",
+      "s": "protects laptops outside the office",
+      "y": "An office-only filter protects nobody at home.",
+      "q": "What protects a laptop on hotel Wi-Fi, and can the user turn it off?",
+      "r": [
+        [
+          "cis",
+          "9.2"
+        ]
+      ]
+    },
+    {
+      "k": "cats",
+      "t": "Lets you choose the categories to block",
+      "s": "lets you choose the categories to block",
+      "y": "Families and schools need this more than malware lists.",
+      "q": "Which categories can we block, and how do we allow one site?",
+      "r": [
+        [
+          "cis",
+          "9.3"
+        ]
+      ]
+    },
+    {
+      "k": "who",
+      "t": "Different rules for different people",
+      "s": "sets different rules for different people",
+      "y": "Finance and the shop floor don't need the same rules.",
+      "q": "Do you tell people apart by name, by device or only by network?",
+      "r": [
+        [
+          "cis",
+          "9.3"
+        ]
+      ]
+    },
+    {
+      "k": "private",
+      "t": "Encrypts the lookup itself",
+      "s": "encrypts the lookup itself",
+      "y": "Plain lookups show your internet company every site you visit.",
+      "q": "Are our website lookups encrypted everywhere, or only where your app runs?",
+      "r": []
+    },
+    {
+      "k": "log",
+      "t": "Keeps a record of lookups",
+      "s": "keeps a record of lookups",
+      "y": "After an incident, this shows which device asked for the bad site.",
+      "q": "How long are the records kept, and where?",
+      "r": [
+        [
+          "cis",
+          "8.6"
+        ]
+      ]
+    },
+    {
+      "k": "home",
+      "t": "Works for a home without an IT person",
+      "s": "works for a home without an IT person",
+      "y": "It has to be set once on the router and forgotten.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

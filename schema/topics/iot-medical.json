@@ -1,0 +1,158 @@
+{
+  "id": "iot-medical",
+  "area": "industrial-iot",
+  "name": "IoT and hospital IoT security",
+  "summary": "Tools that find and protect connected and medical devices.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(1)(ii)(A)",
+      "t": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information …"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "list",
+      "t": "Finds every connected device and says what it is",
+      "s": "finds every connected device and says what it is",
+      "y": "Hospitals and offices usually find a third more than they had listed.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "ID.AM-01"
+        ],
+        [
+          "cis",
+          "1.1"
+        ]
+      ]
+    },
+    {
+      "k": "soft",
+      "t": "Doesn't touch the device",
+      "s": "doesn't touch the device",
+      "y": "A pump on a patient can't be scanned.",
+      "q": "Do you send anything to a device, or do you only listen?",
+      "r": []
+    },
+    {
+      "k": "vuln",
+      "t": "Says which weakness can hurt someone and what to do",
+      "s": "says which weakness can hurt someone and what to do",
+      "y": "Many can never be updated.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "ID.RA-05"
+        ]
+      ]
+    },
+    {
+      "k": "wall",
+      "t": "Puts risky devices behind a wall",
+      "s": "puts risky devices behind a wall",
+      "y": "If you can't fix it, isolate it.",
+      "q": "Does it write the rules in our firewall, or only suggest them?",
+      "r": [
+        [
+          "csf",
+          "PR.IR-01"
+        ]
+      ]
+    },
+    {
+      "k": "recall",
+      "t": "Follows recalls and FDA notices",
+      "s": "follows recalls and FDA notices",
+      "y": "You need to know today, not at the next service.",
+      "q": "After an FDA notice, how soon do you tell us which devices to check?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-02"
+        ]
+      ]
+    },
+    {
+      "k": "work",
+      "t": "Works with your service and repair system",
+      "s": "works with your service and repair system",
+      "y": "The people who fix devices don't live in a security screen.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "fix",
+      "t": "Changes passwords and updates devices from one place",
+      "s": "changes passwords and updates devices from one place",
+      "y": "Cameras and printers still have the password from the box.",
+      "q": "On which of our devices can you change passwords and install updates?",
+      "r": [
+        [
+          "cis",
+          "4.7"
+        ],
+        [
+          "cis",
+          "5.2"
+        ]
+      ]
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

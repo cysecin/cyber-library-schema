@@ -1,0 +1,194 @@
+{
+  "id": "cloud-native",
+  "area": "cloud-apps",
+  "name": "Cloud providers' own security services",
+  "summary": "The security tools built into AWS, Azure, Google Cloud, Oracle Cloud and IBM Cloud.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(a)(2)(iv)",
+      "t": "Implement a mechanism to encrypt and decrypt electronic protected health information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(3)",
+      "t": "Protect by encryption all customer information held or transmitted by you both in transit over external networks and at rest."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.c",
+      "t": "Encryption of electronic customer information, including while in transit or in storage on networks or systems to which unauthorized individuals may have access"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(x)",
+      "t": "Monitor, control, and protect organizational communications … at the external boundaries and key internal boundaries of the information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.16",
+      "t": "Protect the confidentiality of CUI at rest."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "detect",
+      "t": "Built-in attack detection",
+      "s": "has attack detection built in",
+      "y": "It is one switch away and often off.",
+      "q": "Is attack detection on from the start, and what does it cost?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-06"
+        ]
+      ]
+    },
+    {
+      "k": "posture",
+      "t": "Checks your settings",
+      "s": "checks your settings",
+      "y": "Most cloud leaks come from a setting, not from a break-in.",
+      "q": "How often do you check our settings, and what does that cost?",
+      "r": [
+        [
+          "cis",
+          "4.1"
+        ]
+      ]
+    },
+    {
+      "k": "keys",
+      "t": "Lets you hold the encryption keys",
+      "s": "lets you hold the encryption keys",
+      "y": "Then the provider can't open your data alone.",
+      "q": "With our own keys, when can your staff still open our data?",
+      "r": [
+        [
+          "csf",
+          "PR.DS-01"
+        ],
+        [
+          "cis",
+          "3.11"
+        ]
+      ]
+    },
+    {
+      "k": "back",
+      "t": "Backup that an attacker can't delete",
+      "s": "keeps backups that an attacker can't delete",
+      "y": "A copy in the same account goes when the account goes.",
+      "q": "If our main account is stolen, who can still delete the backups?",
+      "r": [
+        [
+          "cis",
+          "11.3"
+        ],
+        [
+          "cis",
+          "11.4"
+        ]
+      ]
+    },
+    {
+      "k": "admin",
+      "t": "Admin rights for a limited time",
+      "s": "gives admin rights for a limited time",
+      "y": "One stolen key with full rights is the whole company.",
+      "q": "How soon do admin rights end by themselves, and who approves them?",
+      "r": [
+        [
+          "cis",
+          "5.4"
+        ]
+      ]
+    },
+    {
+      "k": "proof",
+      "t": "Covered for your rules (PCI DSS, HIPAA, FedRAMP)",
+      "s": "is covered for your rules (PCI DSS, HIPAA, FedRAMP)",
+      "y": "The provider's approval covers its part. You still answer for yours.",
+      "q": "Which of your services are approved for our rules, and which are not?",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "gov",
+      "t": "A separate U.S. government region",
+      "s": "has a separate U.S. government region",
+      "y": "Some contracts name it.",
+      "q": "Which of your services are missing from the U.S. government region?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xmonth",
+      "t": "Paid by the month",
+      "s": "can be paid month by month",
+      "y": "You can leave when it does not fit, without paying for the rest of a year.",
+      "q": "Can we pay month by month, and stop with a month’s notice?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

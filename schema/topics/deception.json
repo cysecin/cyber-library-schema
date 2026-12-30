@@ -1,0 +1,134 @@
+{
+  "id": "deception",
+  "area": "detect-respond",
+  "name": "Deception",
+  "summary": "Decoys and traps that reveal an intruder.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "ftc",
+      "r": "314.4(c)(8)",
+      "t": "Implement policies, procedures, and controls designed to monitor and log the activity of authorized users and detect unauthorized access …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.6",
+      "t": "Monitor organizational systems, including inbound and outbound communications traffic, to detect attacks and indicators of potential attacks."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "decoy",
+      "t": "Places traps that look like yours",
+      "s": "places traps that look like yours",
+      "y": "Nobody has a reason to touch one, so an alert is real.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "DE.CM-01"
+        ]
+      ]
+    },
+    {
+      "k": "id",
+      "t": "Traps for stolen passwords",
+      "s": "sets traps for stolen passwords",
+      "y": "Attackers look for administrator accounts first.",
+      "q": "Where do you plant the fake passwords, and how do staff avoid them?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-03"
+        ]
+      ]
+    },
+    {
+      "k": "act",
+      "t": "Cuts the attacker off",
+      "s": "cuts the attacker off",
+      "y": "The trap should close.",
+      "q": "Once a trap is touched, what gets cut off before a person looks?",
+      "r": [
+        [
+          "csf",
+          "RS.MI-01"
+        ]
+      ]
+    },
+    {
+      "k": "easy",
+      "t": "Sets itself up",
+      "s": "sets itself up",
+      "y": "If it takes a month, it won't be kept up.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "ot",
+      "t": "Covers factory and medical networks",
+      "s": "covers factory and medical networks",
+      "y": "A trap harms nothing there.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

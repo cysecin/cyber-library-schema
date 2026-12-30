@@ -1,0 +1,106 @@
+{
+  "id": "digital-risk",
+  "area": "detect-respond",
+  "name": "Digital risk and brand protection",
+  "summary": "Monitoring for leaked data, fake domains and impersonation.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "take",
+      "t": "Gets the fake site or profile taken down",
+      "s": "gets the fake site or profile taken down",
+      "y": "Every hour it is up, someone pays it.",
+      "q": "What was your median time to take a site down last quarter?",
+      "r": [
+        [
+          "csf",
+          "RS.MI-02"
+        ]
+      ]
+    },
+    {
+      "k": "look",
+      "t": "Finds lookalike web addresses early",
+      "s": "finds lookalike web addresses early",
+      "y": "They are registered days before the attack.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "ID.RA-03"
+        ]
+      ]
+    },
+    {
+      "k": "social",
+      "t": "Watches social media and app stores",
+      "s": "watches social media and app stores",
+      "y": "Fake support accounts go for your customers.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "vip",
+      "t": "Watches for fake versions of your leaders",
+      "s": "watches for fake versions of your leaders",
+      "y": "One voice message can move money.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "dark",
+      "t": "Watches the dark web for your data",
+      "s": "watches the dark web for your data",
+      "y": "You learn before the news does.",
+      "q": "Which hidden forums and markets do you watch, and how often?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-02"
+        ]
+      ]
+    },
+    {
+      "k": "people",
+      "t": "People who do the chasing for you",
+      "s": "has people who do the chasing for you",
+      "y": "Hosting companies answer people who know them.",
+      "q": "Who chases the hosting company, and how many takedowns are in the price?",
+      "r": []
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

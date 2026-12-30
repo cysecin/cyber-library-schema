@@ -1,0 +1,141 @@
+{
+  "id": "antivirus",
+  "area": "devices",
+  "name": "Antivirus",
+  "summary": "Software that finds and blocks malware, scams and other threats on personal computers, phones and tablets.",
+  "audience_sizes": [
+    "H"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "malware",
+      "t": "Stops malware as it arrives",
+      "s": "stops malware as it arrives",
+      "y": "This is the job. Everything else in the box is extra.",
+      "q": "What did it miss in its last independent test, and which lab ran it?",
+      "r": [
+        [
+          "cis",
+          "10.1"
+        ]
+      ]
+    },
+    {
+      "k": "ransom",
+      "t": "Guards your files from ransomware",
+      "s": "guards your files from ransomware",
+      "y": "Photos and records are what ransomware goes for at home.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "10.7"
+        ]
+      ]
+    },
+    {
+      "k": "scam",
+      "t": "Blocks scam and phishing pages",
+      "s": "blocks scam and phishing pages",
+      "y": "Most losses at home start with a link, not a virus.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "9.3"
+        ]
+      ]
+    },
+    {
+      "k": "phones",
+      "t": "Covers phones as well as computers",
+      "s": "covers phones as well as computers",
+      "y": "Scams reach the phone first.",
+      "q": "Which protections work on our phones, and which only on computers?",
+      "r": []
+    },
+    {
+      "k": "leaks",
+      "t": "Watches for your stolen data",
+      "s": "watches for your stolen data",
+      "y": "It tells you when a password of yours is for sale.",
+      "q": "How often do you look for our stolen data, and which kinds?",
+      "r": []
+    },
+    {
+      "k": "kids",
+      "t": "Includes parental controls",
+      "s": "includes parental controls",
+      "y": "One plan for the house is easier to keep up than two.",
+      "q": "Do the parental controls work on phones, and in which plan?",
+      "r": []
+    },
+    {
+      "k": "pass",
+      "t": "Includes a password manager",
+      "s": "includes a password manager",
+      "y": "Reused passwords do more harm than viruses.",
+      "q": "If we cancel, how do we get our passwords out of your password manager?",
+      "r": [
+        [
+          "cis",
+          "5.2"
+        ]
+      ]
+    },
+    {
+      "k": "fw",
+      "t": "Includes a firewall",
+      "s": "includes a firewall",
+      "y": "Windows and Mac already have one, so this is a small plus.",
+      "q": "What does your firewall do that our computer's own doesn't?",
+      "r": [
+        [
+          "cis",
+          "4.5"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

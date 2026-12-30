@@ -1,0 +1,173 @@
+{
+  "id": "code-analysis",
+  "area": "cloud-apps",
+  "name": "Static code analysis",
+  "summary": "Tools that read source code for security flaws before it ships.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "far",
+      "r": "(b)(1)(xii)",
+      "t": "Identify, report, and correct information and information system flaws in a timely manner."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.1",
+      "t": "Identify, report, and correct system flaws in a timely manner."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "lang",
+      "t": "Reads the languages you write",
+      "s": "reads the languages you write",
+      "y": "The best tool is useless on a language it can't read.",
+      "q": "Which of our programming languages can't you read, or read only in part?",
+      "r": [
+        [
+          "cis",
+          "16.12"
+        ]
+      ]
+    },
+    {
+      "k": "pr",
+      "t": "Comments while the code is being written",
+      "s": "comments while the code is being written",
+      "y": "A fix takes minutes today and days next month.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "16.12"
+        ]
+      ]
+    },
+    {
+      "k": "quiet",
+      "t": "Keeps false alarms low",
+      "s": "keeps false alarms low",
+      "y": "Developers stop reading after the tenth false alarm.",
+      "q": "Out of 100 findings on our own code, how many were real?",
+      "r": []
+    },
+    {
+      "k": "fix",
+      "t": "Suggests the fix",
+      "s": "suggests the fix",
+      "y": "Finding is half the job.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "gate",
+      "t": "Can stop a release with a serious hole",
+      "s": "can stop a release with a serious hole",
+      "y": "Without a gate, it is only advice.",
+      "q": "What makes it stop a release, and who can overrule it?",
+      "r": [
+        [
+          "cis",
+          "16.6"
+        ]
+      ]
+    },
+    {
+      "k": "own",
+      "t": "Lets you write your own rules",
+      "s": "lets you write your own rules",
+      "y": "Your code has its own mistakes.",
+      "q": "How long do our developers need to write a rule of their own?",
+      "r": []
+    },
+    {
+      "k": "local",
+      "t": "Can run without sending your code out",
+      "s": "can run without sending your code out",
+      "y": "Some contracts forbid it.",
+      "q": "If it runs on our servers, what still leaves our network?",
+      "r": []
+    },
+    {
+      "k": "also",
+      "t": "Also covers open source parts and leaked secrets",
+      "s": "also covers open source parts and leaked secrets",
+      "y": "Most of your program was written by someone else.",
+      "q": "Are open source parts and leaked secrets in this price, or extra?",
+      "r": [
+        [
+          "cis",
+          "16.4"
+        ],
+        [
+          "cis",
+          "16.5"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

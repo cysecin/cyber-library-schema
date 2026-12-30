@@ -1,0 +1,222 @@
+{
+  "id": "backup",
+  "area": "data-email",
+  "name": "Backup and ransomware recovery",
+  "summary": "Copies of data that survive an attack, and the tools to restore them.",
+  "audience_sizes": [
+    "H",
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(7)(ii)(A)",
+      "t": "Establish and implement procedures to create and maintain retrievable exact copies of electronic protected health information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(h)",
+      "t": "Establish a written incident response plan designed to promptly respond to, and recover from, any security event …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.h",
+      "t": "Measures to protect against destruction, loss, or damage of customer information due to potential environmental hazards, such as fire and water damage or technological failures."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.8.9",
+      "t": "Protect the confidentiality of backup CUI at storage locations."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "lock",
+      "t": "Copies that nobody can change or delete",
+      "s": "keeps copies that nobody can change or delete",
+      "y": "Ransomware goes for the backups first.",
+      "q": "Can your own support staff delete our copies?",
+      "r": [
+        [
+          "cis",
+          "11.3"
+        ],
+        [
+          "csf",
+          "PR.DS-11"
+        ]
+      ]
+    },
+    {
+      "k": "apart",
+      "t": "Keeps one copy away from everything else",
+      "s": "keeps one copy away from everything else",
+      "y": "If it is on the same network, it burns in the same fire.",
+      "q": "Where is the separate copy kept, and can our own passwords reach it?",
+      "r": [
+        [
+          "cis",
+          "11.4"
+        ]
+      ]
+    },
+    {
+      "k": "fast",
+      "t": "Gets you working in hours",
+      "s": "gets you working in hours",
+      "y": "The question is not whether you have a copy. It is how long until you work again.",
+      "q": "How long to bring back our largest server, and will you prove it?",
+      "r": [
+        [
+          "cis",
+          "11.1"
+        ],
+        [
+          "csf",
+          "RC.RP-01"
+        ]
+      ]
+    },
+    {
+      "k": "test",
+      "t": "Tests the restore by itself",
+      "s": "tests the restore by itself",
+      "y": "A backup nobody restored is a hope.",
+      "q": "How often does it test a restore by itself, and what gets checked?",
+      "r": [
+        [
+          "cis",
+          "11.5"
+        ],
+        [
+          "csf",
+          "RC.RP-03"
+        ]
+      ]
+    },
+    {
+      "k": "m365",
+      "t": "Covers Microsoft 365 and Google Workspace",
+      "s": "covers Microsoft 365 and Google Workspace",
+      "y": "Microsoft keeps the service running. Your files are yours to back up.",
+      "q": "What do you leave out when you back up our online mail and files?",
+      "r": [
+        [
+          "cis",
+          "11.2"
+        ]
+      ]
+    },
+    {
+      "k": "pc",
+      "t": "Backs up your computers on its own",
+      "s": "backs up your computers on its own",
+      "y": "If it depends on someone remembering, it won't happen.",
+      "q": "If a laptop misses its backup, who finds out, and when?",
+      "r": [
+        [
+          "cis",
+          "11.2"
+        ]
+      ]
+    },
+    {
+      "k": "mfa",
+      "t": "Needs two people to delete anything",
+      "s": "needs two people to delete anything",
+      "y": "One stolen password should not erase the company.",
+      "q": "With one stolen administrator password, which backups can still be deleted?",
+      "r": [
+        [
+          "cis",
+          "11.3"
+        ]
+      ]
+    },
+    {
+      "k": "scan",
+      "t": "Checks the copy is clean before you restore",
+      "s": "checks the copy is clean before you restore",
+      "y": "Restoring the attacker with the files is a second bad week.",
+      "q": "Before a restore, how do you tell a clean copy from an infected one?",
+      "r": [
+        [
+          "csf",
+          "RC.RP-03"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

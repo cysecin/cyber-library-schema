@@ -1,0 +1,199 @@
+{
+  "id": "ciam",
+  "area": "identity",
+  "name": "Customer sign-in",
+  "summary": "Sign-up, sign-in and account security for a company's own customers.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "ftc",
+      "r": "314.4(c)(5)",
+      "t": "Implement multi-factor authentication for any individual accessing any information system …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "passkey",
+      "t": "Customers can sign in without a password",
+      "s": "lets customers sign in without a password",
+      "y": "Fewer forgotten passwords, and nothing to steal.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "PR.AA-03"
+        ]
+      ]
+    },
+    {
+      "k": "ato",
+      "t": "Stops bots and stolen passwords",
+      "s": "stops bots and stolen passwords",
+      "y": "Your customers reuse passwords, so other companies' leaks hit you.",
+      "q": "If a customer's password leaked elsewhere, what happens at sign-in?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-09"
+        ]
+      ]
+    },
+    {
+      "k": "risk",
+      "t": "Asks for more only when it looks wrong",
+      "s": "asks for more only when it looks wrong",
+      "y": "Every extra step loses customers.",
+      "q": "What share of normal sign-ins gets an extra step at customers like us?",
+      "r": []
+    },
+    {
+      "k": "consent",
+      "t": "Keeps consent and privacy choices",
+      "s": "keeps consent and privacy choices",
+      "y": "State privacy laws ask you to prove what the customer agreed to.",
+      "q": "How would we prove what one customer agreed to, and when?",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "brand",
+      "t": "Looks like your company",
+      "s": "looks like your company",
+      "y": "Customers leave a sign-in page they don't recognize.",
+      "q": "Which parts of the sign-in page and emails can't we change?",
+      "r": []
+    },
+    {
+      "k": "b2b",
+      "t": "Handles partner companies as well as people",
+      "s": "handles partner companies as well as people",
+      "y": "Business customers want to manage their own staff.",
+      "q": "Who manages a partner company's staff, and what do we pay per partner?",
+      "r": []
+    },
+    {
+      "k": "leave",
+      "t": "Lets you take your users with you",
+      "s": "lets you take your users with you",
+      "y": "Changing later is painful if passwords can't be moved.",
+      "q": "Can we export the stored passwords if we leave?",
+      "r": [
+        [
+          "cis",
+          "15.7"
+        ]
+      ]
+    },
+    {
+      "k": "price",
+      "t": "The price holds as you grow",
+      "s": "keeps its price as you grow",
+      "y": "A price per user can jump tenfold in a good month.",
+      "q": "What is the bill if our customers double, and do inactive ones count?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xmonth",
+      "t": "Paid by the month",
+      "s": "can be paid month by month",
+      "y": "You can leave when it does not fit, without paying for the rest of a year.",
+      "q": "Can we pay month by month, and stop with a month’s notice?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

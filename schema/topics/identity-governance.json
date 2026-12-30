@@ -1,0 +1,226 @@
+{
+  "id": "identity-governance",
+  "area": "identity",
+  "name": "Identity governance",
+  "summary": "Tools that decide and review who should have access to what.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(3)(ii)(C)",
+      "t": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(1)(ii)",
+      "t": "Limit authorized users' access only to customer information that they need to perform their duties and functions …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(ii)",
+      "t": "Limit information system access to the types of transactions and functions that authorized users are permitted to execute."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.1.2",
+      "t": "Limit system access to the types of transactions and functions that authorized users are permitted to execute."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "review",
+      "t": "Asks managers who still needs access",
+      "s": "asks managers who still needs access",
+      "y": "Access piles up for years unless someone asks.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "6.8"
+        ],
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "jml",
+      "t": "Gives and removes access when people join, move or leave",
+      "s": "gives and removes access when people join, move or leave",
+      "y": "The day someone leaves is the day access has to end.",
+      "q": "How many of our applications can you remove access from without a person?",
+      "r": [
+        [
+          "cis",
+          "6.1"
+        ],
+        [
+          "cis",
+          "6.2"
+        ]
+      ]
+    },
+    {
+      "k": "sod",
+      "t": "Stops one person holding two jobs that should be apart",
+      "s": "stops one person holding two jobs that should be apart",
+      "y": "The person who creates a supplier should not also pay it.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "ask",
+      "t": "Lets staff request access themselves",
+      "s": "lets staff request access themselves",
+      "y": "It replaces the email chain, and it leaves a record.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "6.1"
+        ]
+      ]
+    },
+    {
+      "k": "conn",
+      "t": "Connects to the systems you run",
+      "s": "connects to the systems you run",
+      "y": "Projects stall on the systems that aren't on the list.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "6.7"
+        ]
+      ]
+    },
+    {
+      "k": "machines",
+      "t": "Covers service accounts and AI agents",
+      "s": "covers service accounts and AI agents",
+      "y": "They outnumber people and nobody owns them.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "5.5"
+        ]
+      ]
+    },
+    {
+      "k": "proof",
+      "t": "Produces the evidence an auditor wants",
+      "s": "produces the evidence an auditor wants",
+      "y": "It saves weeks every audit season.",
+      "q": "Which reports can our auditor pull without our help?",
+      "r": [
+        [
+          "csf",
+          "GV.OV-03"
+        ]
+      ]
+    },
+    {
+      "k": "time",
+      "t": "Goes live in weeks, not years",
+      "s": "goes live in weeks, not years",
+      "y": "Large programs of this kind are known for never finishing.",
+      "q": "What was live after 90 days at your last three customers our size?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xgoogle",
+      "t": "Works with Google Workspace",
+      "s": "works with Google Workspace",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Google Workspace edition does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

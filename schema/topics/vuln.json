@@ -1,0 +1,209 @@
+{
+  "id": "vuln",
+  "area": "detect-respond",
+  "name": "Vulnerability management",
+  "summary": "Tools that find and rank the weaknesses to fix first.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(1)(ii)(A)",
+      "t": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(d)(2)",
+      "t": "For information systems, the monitoring and testing shall include continuous monitoring or periodic penetration testing and vulnerability assessments."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.3",
+      "t": "Regularly test the key controls, systems and procedures of the information security program."
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(xii)",
+      "t": "Identify, report, and correct information and information system flaws in a timely manner."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.11.2",
+      "t": "Scan for vulnerabilities in organizational systems and applications periodically and when new vulnerabilities affecting those systems and applications are identified."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "find",
+      "t": "Finds what is missing an update, everywhere",
+      "s": "finds what is missing an update, everywhere",
+      "y": "The forgotten machine is the way in.",
+      "q": "Can you find a machine that is on none of our lists, and how?",
+      "r": [
+        [
+          "cis",
+          "7.5"
+        ],
+        [
+          "csf",
+          "ID.RA-01"
+        ]
+      ]
+    },
+    {
+      "k": "rank",
+      "t": "Puts first what attackers use now",
+      "s": "puts first what attackers use now",
+      "y": "Only a few in a hundred are ever used in an attack.",
+      "q": "Does your list follow the CISA exploited list the same day?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-05"
+        ]
+      ]
+    },
+    {
+      "k": "out",
+      "t": "Looks at you from the internet",
+      "s": "looks at you from the internet",
+      "y": "That is the side attackers see.",
+      "q": "How often do you scan us from the internet, and how many addresses?",
+      "r": [
+        [
+          "cis",
+          "7.6"
+        ]
+      ]
+    },
+    {
+      "k": "fix",
+      "t": "Fixes it, or hands it to the tool that does",
+      "s": "fixes it, or hands it to the tool that does",
+      "y": "A report never closed a hole.",
+      "q": "Which of our systems can you fix, and which only get a ticket?",
+      "r": [
+        [
+          "cis",
+          "7.7"
+        ],
+        [
+          "cis",
+          "7.4"
+        ]
+      ]
+    },
+    {
+      "k": "cloud",
+      "t": "Covers cloud and containers",
+      "s": "covers cloud and containers",
+      "y": "Servers there live for hours.",
+      "q": "How do you check a cloud server that lives only a few hours?",
+      "r": [
+        [
+          "cis",
+          "7.5"
+        ]
+      ]
+    },
+    {
+      "k": "set",
+      "t": "Checks settings as well",
+      "s": "checks settings as well",
+      "y": "A wrong setting is a hole without a number.",
+      "q": "Which benchmarks do you check our settings against, and is that extra?",
+      "r": [
+        [
+          "cis",
+          "4.1"
+        ]
+      ]
+    },
+    {
+      "k": "pci",
+      "t": "Approved for payment card scans (PCI ASV)",
+      "s": "is approved for payment card scans (PCI ASV)",
+      "y": "If you take cards, you need an approved scan every three months.",
+      "q": "Are you the approved PCI scanner, or does a partner sign the report?",
+      "r": [
+        [
+          "pci",
+          "11.3.2"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

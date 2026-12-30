@@ -1,0 +1,196 @@
+{
+  "id": "firewalls",
+  "area": "networks",
+  "name": "Firewalls",
+  "summary": "Appliances and software that decide which traffic may pass.",
+  "audience_sizes": [
+    "H",
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(e)(1)",
+      "t": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(x)",
+      "t": "Monitor, control, and protect organizational communications … at the external boundaries and key internal boundaries of the information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.1",
+      "t": "Monitor, control, and protect communications (i.e., information transmitted or received by organizational systems) at the external boundaries and key internal boundaries of organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "ips",
+      "t": "Blocks known attacks as they pass",
+      "s": "blocks known attacks as they pass",
+      "y": "A firewall that only opens and closes ports misses attacks inside allowed traffic.",
+      "q": "What is the speed with every protection turned on?",
+      "r": [
+        [
+          "cis",
+          "13.8"
+        ],
+        [
+          "cis",
+          "13.3"
+        ]
+      ]
+    },
+    {
+      "k": "web",
+      "t": "Filters harmful websites",
+      "s": "filters harmful websites",
+      "y": "It protects devices that can't run any software of their own.",
+      "q": "If the subscription ends, what is left of the web filtering?",
+      "r": [
+        [
+          "cis",
+          "9.3"
+        ],
+        [
+          "cis",
+          "9.2"
+        ]
+      ]
+    },
+    {
+      "k": "tls",
+      "t": "Looks inside encrypted traffic",
+      "s": "looks inside encrypted traffic",
+      "y": "Almost all web traffic is encrypted, attacks included.",
+      "q": "How much speed do we lose with inspection on?",
+      "r": [
+        [
+          "cis",
+          "13.10"
+        ]
+      ]
+    },
+    {
+      "k": "vpn",
+      "t": "Connects remote staff and other sites",
+      "s": "connects remote staff and other sites",
+      "y": "Remote access without a second sign-in step is the first thing attackers try.",
+      "q": "Is a second sign-in step included for remote access?",
+      "r": [
+        [
+          "cis",
+          "12.7"
+        ],
+        [
+          "cis",
+          "6.4"
+        ]
+      ]
+    },
+    {
+      "k": "split",
+      "t": "Keeps guests, cameras and work apart",
+      "s": "keeps guests, cameras and work apart",
+      "y": "One hacked camera should not reach the accounting computer.",
+      "q": "How many separate networks can it keep, cameras and guests included?",
+      "r": [
+        [
+          "cis",
+          "12.2"
+        ],
+        [
+          "cis",
+          "13.4"
+        ]
+      ]
+    },
+    {
+      "k": "ha",
+      "t": "Keeps running when a unit or a line fails",
+      "s": "keeps running when a unit or a line fails",
+      "y": "When it stops, everything behind it stops.",
+      "q": "Does the second unit need its own full license?",
+      "r": [
+        [
+          "csf",
+          "PR.IR-03"
+        ]
+      ]
+    },
+    {
+      "k": "one",
+      "t": "One screen for every site",
+      "s": "runs every site from one screen",
+      "y": "Rules set by hand on each box drift apart.",
+      "q": "What does one screen for all our sites cost each year?",
+      "r": [
+        [
+          "cis",
+          "12.3"
+        ]
+      ]
+    },
+    {
+      "k": "pqc",
+      "t": "Post-quantum VPN (ML-KEM)",
+      "s": "has a post-quantum VPN",
+      "y": "Traffic recorded today can be opened later. The standard to protect it exists.",
+      "q": "Which version supports ML-KEM (FIPS 203), and is it in the hardware we would buy?",
+      "r": [
+        [
+          "fips203",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "id-verification",
+  "area": "identity",
+  "name": "Identity verification and fraud prevention",
+  "summary": "Checks that a person is who they claim to be, and that an account is not being abused.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(d)",
+      "t": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(vi)",
+      "t": "Authenticate (or verify) the identities of those users, processes, or devices, as a prerequisite to allowing access to organizational information systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "doc",
+      "t": "Checks a government ID and the face that goes with it",
+      "s": "checks a government ID and the face that goes with it",
+      "y": "A photo of a license is easy to buy.",
+      "q": "",
+      "r": [
+        [
+          "nist63",
+          ""
+        ],
+        [
+          "csf",
+          "PR.AA-02"
+        ]
+      ]
+    },
+    {
+      "k": "live",
+      "t": "Spots deepfakes and recorded video",
+      "s": "spots deepfakes and recorded video",
+      "y": "Fake video calls have already moved real money.",
+      "q": "Which independent lab tested your liveness check, and when?",
+      "r": [
+        [
+          "csf",
+          "PR.AA-02"
+        ]
+      ]
+    },
+    {
+      "k": "desk",
+      "t": "Verifies the caller before a password reset",
+      "s": "verifies the caller before a password reset",
+      "y": "Attackers now simply call the help desk.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "PR.AA-02"
+        ]
+      ]
+    },
+    {
+      "k": "hire",
+      "t": "Checks new hires and contractors",
+      "s": "checks new hires and contractors",
+      "y": "Some remote hires are not who they say.",
+      "q": "How do you prove the person we interviewed is the one who starts work?",
+      "r": [
+        [
+          "csf",
+          "PR.AA-02"
+        ]
+      ]
+    },
+    {
+      "k": "less",
+      "t": "Keeps as little personal data as it can",
+      "s": "keeps as little personal data as it can",
+      "y": "Copies of licenses are what thieves want most.",
+      "q": "How soon do you delete the ID image?",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "level",
+      "t": "States its assurance level (NIST SP 800-63A)",
+      "s": "states its assurance level (NIST SP 800-63A)",
+      "y": "It tells you what the check is worth.",
+      "q": "Which NIST SP 800-63A level do you meet, and who confirmed it?",
+      "r": [
+        [
+          "nist63",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "pen-testing",
+  "area": "services",
+  "name": "Penetration testing firms",
+  "summary": "People who attack you on purpose, so you can fix it first.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "ftc",
+      "r": "314.4(d)(2)",
+      "t": "For information systems, the monitoring and testing shall include continuous monitoring or periodic penetration testing and vulnerability assessments."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.3",
+      "t": "Regularly test the key controls, systems and procedures of the information security program."
+    },
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(1)(ii)(A)",
+      "t": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information …"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.11.1",
+      "t": "Periodically assess the risk to organizational operations (including mission, functions, image, or reputation), organizational assets, and individuals, resulting from the operation of organizational systems and the associated processing, storage, or transmission of CUI."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "test",
+      "t": "People test it, not only a program",
+      "s": "has people test it, not only a program",
+      "y": "A scan finds known holes. A person finds the way in.",
+      "q": "Who will do the work, and what have they found before?",
+      "r": [
+        [
+          "cis",
+          "18.2"
+        ],
+        [
+          "cis",
+          "18.5"
+        ]
+      ]
+    },
+    {
+      "k": "fix",
+      "t": "Explains the fix and tests again",
+      "s": "explains the fix and tests again",
+      "y": "A report nobody can act on is money lost.",
+      "q": "Is the second test included, and for how long after the first?",
+      "r": [
+        [
+          "cis",
+          "18.3"
+        ]
+      ]
+    },
+    {
+      "k": "scope",
+      "t": "Covers what you run (web, cloud, AI, plant)",
+      "s": "covers what you run (web, cloud, AI, plant)",
+      "y": "Test what would hurt you most.",
+      "q": "At this price, which of our systems would stay untested?",
+      "r": [
+        [
+          "cis",
+          "18.1"
+        ]
+      ]
+    },
+    {
+      "k": "audit",
+      "t": "Gives you a report that a standard or a customer asks for",
+      "s": "gives you a report that a standard or a customer asks for",
+      "y": "Many companies buy the test because somebody asked for the paper.",
+      "q": "Will the report name the requirement each test answers?",
+      "r": []
+    },
+    {
+      "k": "soon",
+      "t": "Says when it can start and how long it takes",
+      "s": "says when it can start and how long it takes",
+      "y": "The good ones are booked weeks ahead.",
+      "q": "What is your first open week?",
+      "r": []
+    },
+    {
+      "k": "cert",
+      "t": "Names what its testers are certified in",
+      "s": "names what its testers are certified in",
+      "y": "You are hiring people, not a logo.",
+      "q": "Which certificates do the people on our test hold?",
+      "r": []
+    },
+    {
+      "k": "own",
+      "t": "Its own people do the work",
+      "s": "does the work with its own people",
+      "y": "You are about to show somebody every weak spot you have.",
+      "q": "Will anyone outside your company touch our test?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

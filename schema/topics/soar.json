@@ -1,0 +1,142 @@
+{
+  "id": "soar",
+  "area": "detect-respond",
+  "name": "Automation and AI analysts",
+  "summary": "Tools that triage alerts and run response steps automatically.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(6)(ii)",
+      "t": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(h)",
+      "t": "Establish a written incident response plan designed to promptly respond to, and recover from, any security event …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.g",
+      "t": "Response programs that specify actions to be taken when the national bank or Federal savings association suspects or detects that unauthorized individuals have gained access …"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.6.1",
+      "t": "Establish an operational incident-handling capability for organizational systems that includes preparation, detection, analysis, containment, recovery, and user response activities."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "triage",
+      "t": "Looks at every alert and explains its answer",
+      "s": "looks at every alert and explains its answer",
+      "y": "The first look is where the team's day goes.",
+      "q": "Show us ten alerts it closed by itself, and why.",
+      "r": [
+        [
+          "csf",
+          "RS.MA-02"
+        ]
+      ]
+    },
+    {
+      "k": "build",
+      "t": "Your team can build a workflow without a programmer",
+      "s": "lets your team build a workflow without a programmer",
+      "y": "If only one person can change it, it dies when that person leaves.",
+      "q": "How long until one of us, without coding, builds a first workflow?",
+      "r": []
+    },
+    {
+      "k": "reach",
+      "t": "Connects to the tools you own",
+      "s": "connects to the tools you own",
+      "y": "An automation that can't press the button is a reminder.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "yes",
+      "t": "Asks a person before anything drastic",
+      "s": "asks a person before anything drastic",
+      "y": "A wrong block at noon is an outage.",
+      "q": "Which actions wait for a person, and what if nobody answers?",
+      "r": []
+    },
+    {
+      "k": "case",
+      "t": "Keeps the case in one place",
+      "s": "keeps the case in one place",
+      "y": "You need the record for the report.",
+      "q": "Can we export a whole closed case, and what does it show?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-06"
+        ]
+      ]
+    },
+    {
+      "k": "data",
+      "t": "Says where your data and its AI run",
+      "s": "says where your data and its AI run",
+      "y": "Your alerts hold your secrets.",
+      "q": "Where do our alerts go, and whose AI reads them?",
+      "r": []
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

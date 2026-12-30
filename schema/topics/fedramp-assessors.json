@@ -1,0 +1,92 @@
+{
+  "id": "fedramp-assessors",
+  "area": "services",
+  "name": "FedRAMP assessors",
+  "summary": "Firms that test a cloud service before agencies may use it.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "auth",
+      "t": "On the government's list of FedRAMP assessors (3PAO)",
+      "s": "is on the government’s list of FedRAMP assessors (3PAO)",
+      "y": "Only a listed firm's report counts.",
+      "q": "Can you show us your line on the FedRAMP Marketplace?",
+      "r": [
+        [
+          "fedramp",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "new",
+      "t": "Has worked with the newer path, FedRAMP 20x",
+      "s": "has worked with the newer path, FedRAMP 20x",
+      "y": "The program is moving to it, and few firms have done one.",
+      "q": "How many 20x packages have you taken to the end?",
+      "r": [
+        [
+          "fedramp",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "level",
+      "t": "Covers the level you need, up to High",
+      "s": "covers the level you need, up to High",
+      "y": "The level decides the work, the price and the time.",
+      "q": "How many assessments have you finished at the level we need?",
+      "r": [
+        [
+          "fedramp",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "apart",
+      "t": "Doesn't grade its own work",
+      "s": "doesn't grade its own work",
+      "y": "The firm that prepares you can't be the one that signs.",
+      "q": "Which of your people sell advice, and what keeps them off our assessment?",
+      "r": []
+    },
+    {
+      "k": "done",
+      "t": "Says how many it has finished",
+      "s": "says how many assessments it has finished",
+      "y": "Ask for finished, not started.",
+      "q": "How many of your clients are listed as authorized today?",
+      "r": []
+    },
+    {
+      "k": "when",
+      "t": "Has a date for you",
+      "s": "has a date for you",
+      "y": "Months of work wait on that date.",
+      "q": "What is your first open date?",
+      "r": []
+    },
+    {
+      "k": "ready",
+      "t": "Checks you before the real one",
+      "s": "checks you before the real assessment",
+      "y": "A failed first try costs more than the check.",
+      "q": "How much of the early check counts toward the real assessment?",
+      "r": []
+    },
+    {
+      "k": "after",
+      "t": "Stays for the monthly and yearly checks",
+      "s": "stays for the monthly and yearly checks",
+      "y": "The authorization lasts only while you keep proving it.",
+      "q": "What do the monthly and yearly checks cost after the first year?",
+      "r": []
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "certificates",
+  "area": "identity",
+  "name": "Certificate management",
+  "summary": "Finds every certificate you have and renews it before it expires.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(e)(1)",
+      "t": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(3)",
+      "t": "Protect by encryption all customer information held or transmitted by you both in transit over external networks and at rest."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.c",
+      "t": "Encryption of electronic customer information, including while in transit or in storage on networks or systems to which unauthorized individuals may have access"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.8",
+      "t": "Implement cryptographic mechanisms to prevent unauthorized disclosure of CUI during transmission unless otherwise protected by alternative physical safeguards."
+    },
+    {
+      "s": "ny",
+      "r": "500.15(a)",
+      "t": "… encryption that meets industry standards, to protect nonpublic information held or transmitted by the covered entity both in transit over external networks and at rest."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "certs",
+      "t": "Finds and renews certificates before they expire",
+      "s": "finds and renews certificates before they expire",
+      "y": "Public certificates now last 200 days, and will last 47 by 2029.",
+      "q": "Can you renew ours without a person, on the servers we have?",
+      "r": [
+        [
+          "cis",
+          "3.10"
+        ],
+        [
+          "csf",
+          "ID.AM-08"
+        ]
+      ]
+    },
+    {
+      "k": "put",
+      "t": "Installs the new one where it is used",
+      "s": "installs the new certificate where it is used",
+      "y": "A renewed certificate that nobody installed still takes the site down.",
+      "q": "On which of our servers, load balancers and clouds can you install one without a script?",
+      "r": [
+        [
+          "csf",
+          "ID.AM-08"
+        ]
+      ]
+    },
+    {
+      "k": "any",
+      "t": "Works with the certificate companies you already use",
+      "s": "works with the certificate companies you already use",
+      "y": "You may have to leave one of them in a week.",
+      "q": "Which certificate companies can you order from today?",
+      "r": []
+    },
+    {
+      "k": "issue",
+      "t": "Issues certificates for inside your network",
+      "s": "issues certificates for inside your network",
+      "y": "Machines inside need them as much as your website does.",
+      "q": "Which of our internal machines can't get a certificate from you?",
+      "r": []
+    },
+    {
+      "k": "who",
+      "t": "Controls and records who can issue one",
+      "s": "controls and records who can issue a certificate",
+      "y": "A certificate nobody asked for is a sign of trouble.",
+      "q": "Who can issue a certificate in our name, and where is that recorded?",
+      "r": [
+        [
+          "cis",
+          "8.5"
+        ],
+        [
+          "cis",
+          "6.8"
+        ]
+      ]
+    },
+    {
+      "k": "dev",
+      "t": "Fits into the way your developers work",
+      "s": "fits into the way your developers work",
+      "y": "If it slows them down, they will go around it.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "pqc",
+      "t": "Ready for post-quantum certificates",
+      "s": "is ready for post-quantum certificates",
+      "y": "Certificates are the longest part of that move.",
+      "q": "Which post-quantum algorithms can you issue today, and in which version?",
+      "r": [
+        [
+          "fips204",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "hsm",
+      "t": "Can keep its signing key in tamper-proof hardware",
+      "s": "can keep its signing key in tamper-proof hardware",
+      "y": "Whoever holds that key can sign as you.",
+      "q": "In which tamper-proof hardware can we keep our signing key?",
+      "r": [
+        [
+          "fips1403",
+          ""
+        ],
+        [
+          "csf",
+          "PR.DS-01"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

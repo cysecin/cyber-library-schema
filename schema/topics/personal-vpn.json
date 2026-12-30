@@ -1,0 +1,105 @@
+{
+  "id": "personal-vpn",
+  "area": "networks",
+  "name": "Personal VPN",
+  "summary": "VPN apps people buy for their own devices.",
+  "audience_sizes": [
+    "H"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "audit",
+      "t": "An outside firm checked that it keeps no logs",
+      "s": "had an outside firm check that it keeps no logs",
+      "y": "You are moving your trust from your internet company to this one.",
+      "q": "Which firm checked that you keep no logs, and when?",
+      "r": []
+    },
+    {
+      "k": "kill",
+      "t": "Stops traffic if the VPN drops",
+      "s": "stops traffic if the VPN drops",
+      "y": "Without it, the real address leaks at the worst moment.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "open",
+      "t": "Its apps are open source",
+      "s": "publishes the code of its apps",
+      "y": "Anyone can check what the app really does.",
+      "q": "Which of your apps are open source, and where can anyone read the code?",
+      "r": []
+    },
+    {
+      "k": "many",
+      "t": "Covers the whole family's devices",
+      "s": "covers the whole family's devices",
+      "y": "Phones, laptops and the TV add up fast.",
+      "q": "How many devices can we use at once, the TV included?",
+      "r": []
+    },
+    {
+      "k": "pqc",
+      "t": "Post-quantum protection is on",
+      "s": "has post-quantum protection on",
+      "y": "Traffic recorded today can be opened later.",
+      "q": "Is post-quantum protection on by default, and on which of our devices?",
+      "r": [
+        [
+          "fips203",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "owner",
+      "t": "Says who owns it and where",
+      "s": "says who owns it and where",
+      "y": "Several well-known names belong to one company.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

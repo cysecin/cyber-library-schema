@@ -1,0 +1,214 @@
+{
+  "id": "mobile-security",
+  "area": "devices",
+  "name": "Phone and tablet security",
+  "summary": "Protection for phones and tablets against malicious apps, phishing and unsafe networks.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(5)(ii)(B)",
+      "t": "Procedures for guarding against, detecting, and reporting malicious software."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(xiii)",
+      "t": "Provide protection from malicious code at appropriate locations within organizational information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.2",
+      "t": "Provide protection from malicious code at designated locations within organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "phish",
+      "t": "Stops phishing in texts, email and apps",
+      "s": "stops phishing in texts, email and apps",
+      "y": "A phone shows less of the address, so people tap more.",
+      "q": "Does it cover text messages and chat apps, or only the browser?",
+      "r": [
+        [
+          "cis",
+          "9.3"
+        ],
+        [
+          "csf",
+          "DE.CM-09"
+        ]
+      ]
+    },
+    {
+      "k": "apps",
+      "t": "Finds malicious or leaky apps",
+      "s": "finds malicious or leaky apps",
+      "y": "The store checks apps once; risk changes with every update.",
+      "q": "Does it judge apps we did not install through you?",
+      "r": [
+        [
+          "cis",
+          "2.3"
+        ]
+      ]
+    },
+    {
+      "k": "os",
+      "t": "Spots a hacked or outdated phone",
+      "s": "spots a hacked or outdated phone",
+      "y": "One old phone with mail on it is an open door.",
+      "q": "Can it block mail until the phone is updated?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-09"
+        ]
+      ]
+    },
+    {
+      "k": "net",
+      "t": "Protects on unsafe Wi-Fi",
+      "s": "protects on unsafe Wi-Fi",
+      "y": "Hotel and airport networks are where traffic gets read.",
+      "q": "On a fake hotel Wi-Fi network, what does the phone do by itself?",
+      "r": [
+        [
+          "cis",
+          "3.10"
+        ]
+      ]
+    },
+    {
+      "k": "byod",
+      "t": "Protects personal phones without reading them",
+      "s": "protects personal phones without reading them",
+      "y": "Staff refuse a tool that can see their photos.",
+      "q": "What exactly can an administrator see on a personal phone?",
+      "r": [
+        [
+          "cis",
+          "4.12"
+        ]
+      ]
+    },
+    {
+      "k": "wipe",
+      "t": "Locks or wipes a lost phone",
+      "s": "locks or wipes a lost phone",
+      "y": "A lost phone is the most common phone incident.",
+      "q": "Can it wipe the work part only?",
+      "r": [
+        [
+          "cis",
+          "4.11"
+        ],
+        [
+          "cis",
+          "4.10"
+        ]
+      ]
+    },
+    {
+      "k": "link",
+      "t": "Works with the phone management you own",
+      "s": "works with the phone management you own",
+      "y": "Two consoles that do not talk leave gaps.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "13.5"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xgoogle",
+      "t": "Works with Google Workspace",
+      "s": "works with Google Workspace",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Google Workspace edition does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

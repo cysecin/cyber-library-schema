@@ -1,0 +1,117 @@
+{
+  "id": "skills-training",
+  "area": "risk-people",
+  "name": "Security skills training and ranges",
+  "summary": "Courses, labs and ranges for security staff.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "hands",
+      "t": "Practice on real systems, not only videos",
+      "s": "gives practice on real systems, not only videos",
+      "y": "You can't learn to swim from a film.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "PR.AT-02"
+        ]
+      ]
+    },
+    {
+      "k": "job",
+      "t": "Paths for the job you have",
+      "s": "has paths for the job you have",
+      "y": "A long list of courses is not a plan.",
+      "q": "Which path fits each of our jobs, and how many hours does it take?",
+      "r": [
+        [
+          "csf",
+          "PR.AT-02"
+        ]
+      ]
+    },
+    {
+      "k": "team",
+      "t": "Exercises for the whole team",
+      "s": "has exercises for the whole team",
+      "y": "An incident is a team sport.",
+      "q": "Can our whole team train together, and who leads the exercise?",
+      "r": [
+        [
+          "cis",
+          "17.7"
+        ]
+      ]
+    },
+    {
+      "k": "proof",
+      "t": "Leads to a certificate employers know",
+      "s": "leads to a certificate employers know",
+      "y": "It counts for hiring, and for some contracts.",
+      "q": "Is it on the DoD 8140 list for the role we need?",
+      "r": [
+        [
+          "dod8140",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "new",
+      "t": "New attacks within weeks",
+      "s": "adds new attacks within weeks",
+      "y": "Last year's lab teaches last year's attack.",
+      "q": "What is your newest lab, and how soon after the attack was it ready?",
+      "r": []
+    },
+    {
+      "k": "dev",
+      "t": "Teaches your developers in their own language",
+      "s": "teaches your developers in their own language",
+      "y": "The cheapest hole is the one never written.",
+      "q": "How many exercises do you have in the programming language our developers use?",
+      "r": [
+        [
+          "cis",
+          "16.9"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

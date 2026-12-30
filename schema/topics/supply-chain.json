@@ -1,0 +1,179 @@
+{
+  "id": "supply-chain",
+  "area": "cloud-apps",
+  "name": "Open source and software supply chain",
+  "summary": "Tools that check open source packages, container images and build pipelines.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "far",
+      "r": "(b)(1)(xii)",
+      "t": "Identify, report, and correct information and information system flaws in a timely manner."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.1",
+      "t": "Identify, report, and correct system flaws in a timely manner."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "known",
+      "t": "Finds known holes in open source parts",
+      "s": "finds known holes in open source parts",
+      "y": "Most of a modern program is open source.",
+      "q": "How many hours after a hole is published do you warn us?",
+      "r": [
+        [
+          "cis",
+          "16.4"
+        ],
+        [
+          "cis",
+          "16.5"
+        ]
+      ]
+    },
+    {
+      "k": "reach",
+      "t": "Shows which holes your program really uses",
+      "s": "shows which holes your program really uses",
+      "y": "Nine in ten alerts never touch your code.",
+      "q": "In which languages can you tell whether we really use the faulty part?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-05"
+        ]
+      ]
+    },
+    {
+      "k": "mal",
+      "t": "Blocks harmful packages before they install",
+      "s": "blocks harmful packages before they install",
+      "y": "Attackers now publish packages with names close to real ones.",
+      "q": "How fast was the last harmful npm package blocked for your customers?",
+      "r": [
+        [
+          "cis",
+          "16.5"
+        ]
+      ]
+    },
+    {
+      "k": "fix",
+      "t": "Opens the fix for you",
+      "s": "opens the fix for you",
+      "y": "A list of 300 problems helps nobody.",
+      "q": "How do you know your fix won't break our program?",
+      "r": [
+        [
+          "cis",
+          "7.4"
+        ]
+      ]
+    },
+    {
+      "k": "sbom",
+      "t": "Writes the parts list your customers ask for (SBOM)",
+      "s": "writes the parts list your customers ask for (SBOM)",
+      "y": "Government and hospital buyers now ask for it.",
+      "q": "Which formats can our customers get the parts list in?",
+      "r": [
+        [
+          "cis",
+          "16.4"
+        ],
+        [
+          "csf",
+          "ID.AM-02"
+        ]
+      ]
+    },
+    {
+      "k": "lic",
+      "t": "Warns about licenses that could bind you",
+      "s": "warns about licenses that could bind you",
+      "y": "Some licenses make you publish your own code.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "gate",
+      "t": "Can stop a release",
+      "s": "can stop a release",
+      "y": "Without a gate, it is only advice.",
+      "q": "Who decides which holes stop a release, you or us?",
+      "r": [
+        [
+          "cis",
+          "16.12"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

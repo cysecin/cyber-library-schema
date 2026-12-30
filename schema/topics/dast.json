@@ -1,0 +1,170 @@
+{
+  "id": "dast",
+  "area": "cloud-apps",
+  "name": "Dynamic and mobile app testing",
+  "summary": "Tools that test a running website, API or mobile app from the outside.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "ftc",
+      "r": "314.4(d)(2)",
+      "t": "For information systems, the monitoring and testing shall include continuous monitoring or periodic penetration testing and vulnerability assessments."
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(xii)",
+      "t": "Identify, report, and correct information and information system flaws in a timely manner."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.11.2",
+      "t": "Scan for vulnerabilities in organizational systems and applications periodically and when new vulnerabilities affecting those systems and applications are identified."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "login",
+      "t": "Tests behind the sign-in page",
+      "s": "tests behind the sign-in page",
+      "y": "Most of the application is behind it.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "16.13"
+        ]
+      ]
+    },
+    {
+      "k": "api",
+      "t": "Tests APIs too",
+      "s": "tests APIs too",
+      "y": "Phone apps are mostly API.",
+      "q": "Which kinds of API can you test, and what do you need first?",
+      "r": [
+        [
+          "cis",
+          "16.13"
+        ]
+      ]
+    },
+    {
+      "k": "proof",
+      "t": "Proves the hole is real",
+      "s": "proves the hole is real",
+      "y": "Nobody fixes what can't be shown.",
+      "q": "What proof comes with each finding, so our developers can repeat it?",
+      "r": []
+    },
+    {
+      "k": "auto",
+      "t": "Runs with every release",
+      "s": "runs with every release",
+      "y": "A yearly test is out of date the next day.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "16.12"
+        ]
+      ]
+    },
+    {
+      "k": "safe",
+      "t": "Safe to run on the live site",
+      "s": "is safe to run on the live site",
+      "y": "A test that breaks the shop is worse than the hole.",
+      "q": "Which of your tests could slow or break our live site?",
+      "r": []
+    },
+    {
+      "k": "logic",
+      "t": "Finds people reading other people's data",
+      "s": "finds people reading other people's data",
+      "y": "Scanners usually miss it, and it is the costly one.",
+      "q": "How do you test whether one customer can open another's records?",
+      "r": [
+        [
+          "cis",
+          "16.13"
+        ]
+      ]
+    },
+    {
+      "k": "human",
+      "t": "People check the results",
+      "s": "has people check the results",
+      "y": "Useful if you have nobody to read the report.",
+      "q": "Who checks the results before we see them, and at what price?",
+      "r": [
+        [
+          "cis",
+          "18.2"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "door-access",
+  "area": "industrial-iot",
+  "name": "Door access",
+  "summary": "The cards, phones and readers that decide who comes in.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.310(a)(1)",
+      "t": "Implement policies and procedures to limit physical access to its electronic information systems and the facility or facilities in which they are housed …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.b",
+      "t": "Access restrictions at physical locations containing customer information, such as buildings, computer facilities, and records storage facilities …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(viii)",
+      "t": "Limit physical access to organizational information systems, equipment, and the respective operating environments to authorized individuals."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.10.1",
+      "t": "Limit physical access to organizational systems, equipment, and the respective operating environments to authorized individuals."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "door",
+      "t": "Uses cards that can't be copied",
+      "s": "uses cards that can't be copied",
+      "y": "The old cards are copied with a twenty-dollar tool.",
+      "q": "Which card technology comes with the readers we already have?",
+      "r": [
+        [
+          "csf",
+          "PR.AA-06"
+        ]
+      ]
+    },
+    {
+      "k": "log",
+      "t": "Keeps a record of who came in",
+      "s": "keeps a record of who came in",
+      "y": "You will need last Tuesday.",
+      "q": "How many months of door records do you keep, and can we export them?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-02"
+        ]
+      ]
+    },
+    {
+      "k": "mfa",
+      "t": "Second step to open the console",
+      "s": "asks for a second step to open the console",
+      "y": "Whoever opens that screen opens every door.",
+      "q": "Which second sign-in step protects the console, and can we require it for everyone?",
+      "r": [
+        [
+          "cis",
+          "6.5"
+        ],
+        [
+          "csf",
+          "PR.AA-03"
+        ]
+      ]
+    },
+    {
+      "k": "off",
+      "t": "Works when the internet is down",
+      "s": "works when the internet is down",
+      "y": "The door still has to open.",
+      "q": "How long do the doors work with the internet down, and with the power out?",
+      "r": []
+    },
+    {
+      "k": "gone",
+      "t": "Takes a person off the doors the day they leave",
+      "s": "takes a person off the doors the day they leave",
+      "y": "The badge of someone who left is the easiest way in.",
+      "q": "Can it follow our staff list by itself?",
+      "r": [
+        [
+          "cis",
+          "6.2"
+        ],
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "upd",
+      "t": "Updates itself, and says for how many years",
+      "s": "updates itself, and says for how many years",
+      "y": "Door hardware stays on the wall for ten years.",
+      "q": "For how many years do the door readers and controllers get updates by themselves?",
+      "r": [
+        [
+          "cis",
+          "7.3"
+        ]
+      ]
+    },
+    {
+      "k": "ban",
+      "t": "Not on the federal banned list (NDAA section 889)",
+      "s": "is not on the federal banned list (NDAA section 889)",
+      "y": "Government work forbids several makers of cameras and intercoms.",
+      "q": "Who makes the parts inside, and are any banned under section 889?",
+      "r": [
+        [
+          "sec889",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

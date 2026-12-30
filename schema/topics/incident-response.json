@@ -1,0 +1,162 @@
+{
+  "id": "incident-response",
+  "area": "services",
+  "name": "Incident response firms",
+  "summary": "Firms you call during a break-in, and can sign before one.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(6)(ii)",
+      "t": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(h)",
+      "t": "Establish a written incident response plan designed to promptly respond to, and recover from, any security event …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.g",
+      "t": "Response programs that specify actions to be taken when the national bank or Federal savings association suspects or detects that unauthorized individuals have gained access …"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.6.1",
+      "t": "Establish an operational incident-handling capability for organizational systems that includes preparation, detection, analysis, containment, recovery, and user response activities."
+    },
+    {
+      "s": "ny",
+      "r": "500.16(a)(1)",
+      "t": "Incident response plans shall be reasonably designed to enable prompt response to, and recovery from, any cybersecurity event …"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "now",
+      "t": "Answers day and night when you are attacked",
+      "s": "answers day and night when you are attacked",
+      "y": "The first day decides the cost.",
+      "q": "If we call tonight, who picks up, and when is someone working?",
+      "r": [
+        [
+          "csf",
+          "RS.MA-01"
+        ]
+      ]
+    },
+    {
+      "k": "fast",
+      "t": "Says how fast someone starts",
+      "s": "says how fast someone starts",
+      "y": "Every hour the attacker stays, there is more to repair.",
+      "q": "How soon is a person working on our case, and is that in the contract?",
+      "r": [
+        [
+          "csf",
+          "RS.MA-02"
+        ]
+      ]
+    },
+    {
+      "k": "ret",
+      "t": "Signed before you need it",
+      "s": "can be signed before you need it",
+      "y": "Without a contract you wait in line.",
+      "q": "What happens to hours we don't use?",
+      "r": [
+        [
+          "cis",
+          "17.2"
+        ]
+      ]
+    },
+    {
+      "k": "ins",
+      "t": "Accepted by your insurer",
+      "s": "is accepted by insurers",
+      "y": "If it isn't on the list, you may pay twice.",
+      "q": "Which insurers have you on their list, and is ours one of them?",
+      "r": []
+    },
+    {
+      "k": "back",
+      "t": "Gets you running again, not only investigates",
+      "s": "gets you running again, not only investigates",
+      "y": "A report on how it happened does not reopen the business.",
+      "q": "Who rebuilds the servers and the mail, your people or ours?",
+      "r": [
+        [
+          "csf",
+          "RC.RP-02"
+        ]
+      ]
+    },
+    {
+      "k": "proof",
+      "t": "Finds out how they got in, and keeps the evidence",
+      "s": "finds out how they got in, and keeps the evidence",
+      "y": "If you don't find the door, they come back through it.",
+      "q": "How often do you find how the attacker got in, and who keeps the evidence?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-03"
+        ],
+        [
+          "csf",
+          "RS.AN-07"
+        ]
+      ]
+    },
+    {
+      "k": "pay",
+      "t": "Deals with the people asking for ransom",
+      "s": "deals with the people asking for ransom",
+      "y": "You don't want to write that first message yourself.",
+      "q": "Who talks to them, and who checks that paying is legal?",
+      "r": []
+    },
+    {
+      "k": "drill",
+      "t": "Practices with your leaders",
+      "s": "practices with your leaders",
+      "y": "The first time should not be the real time.",
+      "q": "Who from our side joins the drill, and what do we get afterward?",
+      "r": [
+        [
+          "cis",
+          "17.7"
+        ],
+        [
+          "csf",
+          "ID.IM-02"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

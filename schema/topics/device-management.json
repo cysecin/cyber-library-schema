@@ -1,0 +1,230 @@
+{
+  "id": "device-management",
+  "area": "devices",
+  "name": "Device management and patching",
+  "summary": "Tools that enroll devices, push settings and install security updates.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "ftc",
+      "r": "314.4(c)(2)",
+      "t": "Identify and manage the data, personnel, devices, systems, and facilities that enable you to achieve business purposes …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(xii)",
+      "t": "Identify, report, and correct information and information system flaws in a timely manner."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.1",
+      "t": "Identify, report, and correct system flaws in a timely manner."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.3",
+      "t": "Regularly test the key controls, systems and procedures of the information security program."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "ospatch",
+      "t": "Installs system updates by itself",
+      "s": "installs system updates by itself",
+      "y": "A missed update is the easiest way in, and the easiest to close.",
+      "q": "How long after a critical fix comes out is it on our machines?",
+      "r": [
+        [
+          "cis",
+          "7.3"
+        ],
+        [
+          "csf",
+          "PR.PS-02"
+        ]
+      ]
+    },
+    {
+      "k": "apps",
+      "t": "Updates other makers' programs too",
+      "s": "updates other makers' programs too",
+      "y": "Browsers and PDF readers get attacked more than Windows itself.",
+      "q": "Which of our programs are not on your list?",
+      "r": [
+        [
+          "cis",
+          "7.4"
+        ]
+      ]
+    },
+    {
+      "k": "list",
+      "t": "Lists every device and what is on it",
+      "s": "lists every device and what is on it",
+      "y": "You can't protect a laptop nobody remembers.",
+      "q": "Does it find devices that have no agent?",
+      "r": [
+        [
+          "cis",
+          "1.1"
+        ],
+        [
+          "cis",
+          "2.1"
+        ],
+        [
+          "csf",
+          "ID.AM-01"
+        ]
+      ]
+    },
+    {
+      "k": "config",
+      "t": "Sets and checks secure settings",
+      "s": "sets and checks secure settings",
+      "y": "Default settings are made for easy setup, not for safety.",
+      "q": "Which benchmark do your ready-made settings follow?",
+      "r": [
+        [
+          "cis",
+          "4.1"
+        ],
+        [
+          "csf",
+          "PR.PS-01"
+        ]
+      ]
+    },
+    {
+      "k": "away",
+      "t": "Reaches laptops away from the office",
+      "s": "reaches laptops away from the office",
+      "y": "A laptop at home still has to get its updates.",
+      "q": "How does a laptop that never visits the office get its updates?",
+      "r": []
+    },
+    {
+      "k": "wipe",
+      "t": "Locks or wipes a lost device",
+      "s": "locks or wipes a lost device",
+      "y": "A lost laptop becomes a data breach unless it can be wiped.",
+      "q": "If a lost laptop is offline, when does the wipe happen?",
+      "r": [
+        [
+          "cis",
+          "4.11"
+        ]
+      ]
+    },
+    {
+      "k": "phones",
+      "t": "Manages phones and tablets too",
+      "s": "manages phones and tablets too",
+      "y": "One tool for all devices means nothing is forgotten.",
+      "q": "Which phones and tablets can you manage, and at what extra price?",
+      "r": [
+        [
+          "cis",
+          "4.12"
+        ]
+      ]
+    },
+    {
+      "k": "proof",
+      "t": "Gives a report an auditor will accept",
+      "s": "gives a report an auditor will accept",
+      "y": "Insurers and customers ask for proof of patching.",
+      "q": "Can the report show what was late, and why?",
+      "r": [
+        [
+          "cis",
+          "7.7"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

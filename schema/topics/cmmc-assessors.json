@@ -1,0 +1,90 @@
+{
+  "id": "cmmc-assessors",
+  "area": "services",
+  "name": "CMMC assessors",
+  "summary": "Firms that can certify a company that works for the Department of Defense.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "auth",
+      "t": "On the official list of CMMC assessors (C3PAO)",
+      "s": "is on the official list of CMMC assessors (C3PAO)",
+      "y": "Only a listed firm can certify you.",
+      "q": "Can you show us your line on the Cyber AB Marketplace today?",
+      "r": [
+        [
+          "cmmc",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "apart",
+      "t": "Doesn't grade its own work",
+      "s": "doesn't grade its own work",
+      "y": "The firm that prepares you can't be the one that certifies you.",
+      "q": "If you help us prepare, which other firm certifies us?",
+      "r": []
+    },
+    {
+      "k": "done",
+      "t": "Says how many it has finished",
+      "s": "says how many assessments it has finished",
+      "y": "Ask for finished, not started.",
+      "q": "How many final Level 2 certificates have you issued?",
+      "r": []
+    },
+    {
+      "k": "when",
+      "t": "Has a date for you",
+      "s": "has a date for you",
+      "y": "Lines are long before a deadline.",
+      "q": "What is your first open date?",
+      "r": []
+    },
+    {
+      "k": "ready",
+      "t": "Helps you get ready",
+      "s": "helps you get ready",
+      "y": "Most time goes to getting ready, not to the assessment.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "after",
+      "t": "Stays with you between assessments",
+      "s": "stays with you between assessments",
+      "y": "Someone in your company signs every year that you still comply.",
+      "q": "Who helps us keep the proof up to date in years two and three?",
+      "r": []
+    },
+    {
+      "k": "cloud",
+      "t": "Offers a ready place for controlled data",
+      "s": "offers a ready place for controlled data",
+      "y": "It can shrink the part of your company that is assessed.",
+      "q": "Once your cloud holds our controlled data, what still gets assessed here?",
+      "r": [
+        [
+          "cmmc",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

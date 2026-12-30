@@ -1,0 +1,194 @@
+{
+  "id": "awareness",
+  "area": "risk-people",
+  "name": "Security awareness training",
+  "summary": "Training and phishing tests for staff.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(5)(i)",
+      "t": "Implement a security awareness and training program for all members of its workforce (including management)."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(e)(1)",
+      "t": "Providing your personnel with security awareness training that is updated as necessary to reflect risks identified by the risk assessment"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.2",
+      "t": "Train staff to implement the national bank's or Federal savings association's information security program."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.2.1",
+      "t": "Ensure that managers, systems administrators, and users of organizational systems are made aware of the security risks associated with their activities and of the applicable policies, standards, and procedures related to the security of those systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "short",
+      "t": "Short lessons people finish",
+      "s": "has short lessons people finish",
+      "y": "One hour a year teaches nothing.",
+      "q": "How many minutes a month per person, and what share finish?",
+      "r": [
+        [
+          "cis",
+          "14.1"
+        ],
+        [
+          "csf",
+          "PR.AT-01"
+        ]
+      ]
+    },
+    {
+      "k": "phish",
+      "t": "Sends practice phishing emails",
+      "s": "sends practice phishing emails",
+      "y": "People learn from the one they fell for.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "14.2"
+        ]
+      ]
+    },
+    {
+      "k": "report",
+      "t": "Gives people a button to report",
+      "s": "gives people a button to report",
+      "y": "One person who reports protects everyone else.",
+      "q": "Who checks the emails people report, you or us, and how fast?",
+      "r": [
+        [
+          "cis",
+          "14.6"
+        ]
+      ]
+    },
+    {
+      "k": "role",
+      "t": "Different lessons for different jobs",
+      "s": "has different lessons for different jobs",
+      "y": "Payroll and IT are attacked in different ways.",
+      "q": "Which jobs get lessons of their own, and how many for each?",
+      "r": [
+        [
+          "cis",
+          "14.9"
+        ],
+        [
+          "csf",
+          "PR.AT-02"
+        ]
+      ]
+    },
+    {
+      "k": "new",
+      "t": "Covers voice, text and deepfakes",
+      "s": "covers voice, text and deepfakes",
+      "y": "The fake boss now calls.",
+      "q": "How do you practice fake calls, texts and videos with our staff?",
+      "r": [
+        [
+          "cis",
+          "14.2"
+        ]
+      ]
+    },
+    {
+      "k": "run",
+      "t": "Runs itself, or someone runs it for you",
+      "s": "runs itself, or someone runs it for you",
+      "y": "A program nobody has time to run stops in March.",
+      "q": "If nobody here touches it for months, what keeps running by itself?",
+      "r": []
+    },
+    {
+      "k": "proof",
+      "t": "Shows your insurer and auditor who did it",
+      "s": "shows your insurer and auditor who did it",
+      "y": "They will ask for the list.",
+      "q": "Does the report show each person's name and date, or only totals?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xgoogle",
+      "t": "Works with Google Workspace",
+      "s": "works with Google Workspace",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Google Workspace edition does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

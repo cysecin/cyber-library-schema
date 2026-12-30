@@ -1,0 +1,251 @@
+{
+  "id": "endpoint",
+  "area": "devices",
+  "name": "Endpoint protection and EDR",
+  "summary": "Software on computers and servers that blocks attacks and records what happened.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(5)(ii)(B)",
+      "t": "Procedures for guarding against, detecting, and reporting malicious software."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(xiii)",
+      "t": "Provide protection from malicious code at appropriate locations within organizational information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.2",
+      "t": "Provide protection from malicious code at designated locations within organizational systems."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(8)",
+      "t": "Implement policies, procedures, and controls designed to monitor and log the activity of authorized users and detect unauthorized access …"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "malware",
+      "t": "Stops malware, known and new",
+      "s": "stops malware, known and new",
+      "y": "A signature list alone misses anything new, so it has to judge behavior too.",
+      "q": "Which independent lab tested this version this year, and what was the result?",
+      "r": [
+        [
+          "cis",
+          "10.1"
+        ],
+        [
+          "cis",
+          "10.7"
+        ],
+        [
+          "csf",
+          "DE.CM-09"
+        ]
+      ]
+    },
+    {
+      "k": "edr",
+      "t": "Records what an attacker did on each device",
+      "s": "records what an attacker did on each device",
+      "y": "Without a recording, nobody can say what was taken or how it started.",
+      "q": "How many days of activity are kept in the price quoted?",
+      "r": [
+        [
+          "cis",
+          "13.2"
+        ],
+        [
+          "csf",
+          "RS.AN-03"
+        ]
+      ]
+    },
+    {
+      "k": "watch",
+      "t": "Has people who answer alerts day and night",
+      "s": "has people who answer alerts day and night",
+      "y": "An alert at 3 a.m. helps only when somebody answers it.",
+      "q": "Is the round-the-clock team yours, and may it act without calling us first?",
+      "r": [
+        [
+          "csf",
+          "DE.AE-02"
+        ],
+        [
+          "csf",
+          "RS.MA-02"
+        ]
+      ]
+    },
+    {
+      "k": "isolate",
+      "t": "Cuts an infected device off the network",
+      "s": "cuts an infected device off the network",
+      "y": "One click that stops the spread is worth more than ten alerts.",
+      "q": "Can the device still be reached by us after it is cut off?",
+      "r": [
+        [
+          "csf",
+          "RS.MI-01"
+        ]
+      ]
+    },
+    {
+      "k": "os",
+      "t": "Covers Windows, Mac and Linux, servers included",
+      "s": "covers Windows, Mac and Linux, servers included",
+      "y": "Attackers pick the one machine that was left out.",
+      "q": "Which of our systems are not covered, and which old versions?",
+      "r": [
+        [
+          "cis",
+          "10.1"
+        ]
+      ]
+    },
+    {
+      "k": "rollback",
+      "t": "Undoes what ransomware changed",
+      "s": "undoes what ransomware changed",
+      "y": "Recovery in minutes beats a restore that takes days, but it never replaces a backup.",
+      "q": "Does rollback work on servers and shared folders, or only on laptops?",
+      "r": [
+        [
+          "csf",
+          "RS.MI-02"
+        ]
+      ]
+    },
+    {
+      "k": "patch",
+      "t": "Shows or installs missing updates",
+      "s": "shows or installs missing updates",
+      "y": "A missing update is a hole that everybody can read about.",
+      "q": "Does it install the update, or only list it?",
+      "r": [
+        [
+          "cis",
+          "7.3"
+        ],
+        [
+          "cis",
+          "7.7"
+        ]
+      ]
+    },
+    {
+      "k": "usb",
+      "t": "Controls USB drives and other devices",
+      "s": "controls USB drives and other devices",
+      "y": "Drives carry malware in and files out.",
+      "q": "Can one person be allowed one drive for one day?",
+      "r": [
+        [
+          "cis",
+          "10.4"
+        ],
+        [
+          "cis",
+          "3.9"
+        ]
+      ]
+    },
+    {
+      "k": "xdr",
+      "t": "Joins endpoint, sign-in, email and cloud alerts",
+      "s": "joins endpoint, sign-in, email and cloud alerts",
+      "y": "An attack crosses all four, and one screen shows the whole path.",
+      "q": "Which of the tools we already own can feed it, and at what price?",
+      "r": [
+        [
+          "csf",
+          "DE.AE-03"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

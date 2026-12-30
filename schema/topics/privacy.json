@@ -1,0 +1,161 @@
+{
+  "id": "privacy",
+  "area": "data-email",
+  "name": "Privacy and data governance",
+  "summary": "Tools for privacy requests, consent and data inventories.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "ftc",
+      "r": "314.4(c)(2)",
+      "t": "Identify and manage the data, personnel, devices, systems, and facilities that enable you to achieve business purposes …"
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "ask",
+      "t": "Handles requests from people about their data",
+      "s": "handles requests from people about their data",
+      "y": "State laws give you about 45 days to answer.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "map",
+      "t": "Keeps a map of where personal data is",
+      "s": "keeps a map of where personal data is",
+      "y": "You can't delete what you can't find.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "3.2"
+        ],
+        [
+          "csf",
+          "ID.AM-07"
+        ]
+      ]
+    },
+    {
+      "k": "consent",
+      "t": "Runs cookies and consent the way each state asks",
+      "s": "runs cookies and consent the way each state asks",
+      "y": "Trackers that fire before a yes are what lawsuits are about.",
+      "q": "Can you prove no tracker fires before a visitor says yes?",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "risk",
+      "t": "Guides privacy risk reviews",
+      "s": "guides privacy risk reviews",
+      "y": "Several states now ask for them in writing.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "vendor",
+      "t": "Tracks who you share data with",
+      "s": "tracks who you share data with",
+      "y": "Your supplier's leak is still your letter to customers.",
+      "q": "If a supplier leaks, how fast can you list the data it had?",
+      "r": [
+        [
+          "cis",
+          "15.1"
+        ]
+      ]
+    },
+    {
+      "k": "less",
+      "t": "Keeps only what the law lets you keep",
+      "s": "keeps only what the law lets you keep",
+      "y": "What you don't keep can't leak.",
+      "q": "Can it delete old personal data by itself, and in which systems?",
+      "r": [
+        [
+          "cis",
+          "3.4"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xmonth",
+      "t": "Paid by the month",
+      "s": "can be paid month by month",
+      "y": "You can leave when it does not fit, without paying for the rest of a year.",
+      "q": "Can we pay month by month, and stop with a month’s notice?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

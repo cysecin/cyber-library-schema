@@ -1,0 +1,165 @@
+{
+  "id": "threat-intel",
+  "area": "detect-respond",
+  "name": "Threat intelligence",
+  "summary": "Feeds and platforms that track attackers and what they use.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(1)(ii)(A)",
+      "t": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(b)",
+      "t": "Base your information security program on a risk assessment that identifies reasonably foreseeable internal and external risks to the security, confidentiality, and integrity of customer information …"
+    },
+    {
+      "s": "glba",
+      "r": "III.B.1",
+      "t": "Identify reasonably foreseeable internal and external threats that could result in unauthorized disclosure, misuse, alteration, or destruction of customer information …"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.11.1",
+      "t": "Periodically assess the risk to organizational operations (including mission, functions, image, or reputation), organizational assets, and individuals, resulting from the operation of organizational systems and the associated processing, storage, or transmission of CUI."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "you",
+      "t": "Tells you about threats to you, not to everyone",
+      "s": "tells you about threats to you, not to everyone",
+      "y": "A feed of the whole world is noise.",
+      "q": "Show us three things about our company from last month.",
+      "r": [
+        [
+          "csf",
+          "ID.RA-02"
+        ],
+        [
+          "csf",
+          "ID.RA-03"
+        ]
+      ]
+    },
+    {
+      "k": "leak",
+      "t": "Finds your stolen passwords for sale",
+      "s": "finds your stolen passwords for sale",
+      "y": "You can change them before they are used.",
+      "q": "How old are our stolen passwords by the time you find them?",
+      "r": [
+        [
+          "csf",
+          "DE.AE-07"
+        ]
+      ]
+    },
+    {
+      "k": "vuln",
+      "t": "Says which holes are being used in attacks now",
+      "s": "says which holes are being used in attacks now",
+      "y": "It decides what to patch this week.",
+      "q": "What tells you a hole is being used in attacks now?",
+      "r": [
+        [
+          "csf",
+          "ID.RA-01"
+        ],
+        [
+          "csf",
+          "ID.RA-02"
+        ]
+      ]
+    },
+    {
+      "k": "feed",
+      "t": "Goes straight into your firewall and log system",
+      "s": "goes straight into your firewall and log system",
+      "y": "A PDF blocks nothing.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "DE.AE-07"
+        ]
+      ]
+    },
+    {
+      "k": "who",
+      "t": "Explains who is behind it and how they work",
+      "s": "explains who is behind it and how they work",
+      "y": "It helps you prepare for the next step.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "ID.RA-03"
+        ]
+      ]
+    },
+    {
+      "k": "human",
+      "t": "You can ask a person",
+      "s": "lets you ask a person",
+      "y": "Some questions have no button.",
+      "q": "Who answers our questions, how fast, and how many are included?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "cyber-insurance",
+  "area": "risk-people",
+  "name": "Cyber insurance",
+  "summary": "Policies that pay for the cost of a cyber incident.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "ransom",
+      "t": "Pays for ransomware and extortion",
+      "s": "pays for ransomware and extortion",
+      "y": "Some policies cut this to a small part of the total.",
+      "q": "How much of the total is left for ransomware, and do we pay a share of it?",
+      "r": [
+        [
+          "csf",
+          "GV.RM-04"
+        ]
+      ]
+    },
+    {
+      "k": "fraud",
+      "t": "Pays when someone is tricked into sending money",
+      "s": "pays when someone is tricked into sending money",
+      "y": "It is the most common loss, and the limit is often small.",
+      "q": "What is the limit for a payment we send by mistake to a thief?",
+      "r": []
+    },
+    {
+      "k": "down",
+      "t": "Pays for the days you can't work",
+      "s": "pays for the days you can't work",
+      "y": "For most companies this costs more than the ransom.",
+      "q": "How many hours before it starts to pay? Does it cover our cloud provider's outage?",
+      "r": [
+        [
+          "csf",
+          "GV.RM-04"
+        ]
+      ]
+    },
+    {
+      "k": "team",
+      "t": "Sends lawyers and experts after an attack",
+      "s": "sends lawyers and experts after an attack",
+      "y": "You call one number and they start.",
+      "q": "How many hours after our call does someone start, and can we use our own team?",
+      "r": [
+        [
+          "csf",
+          "RS.MA-01"
+        ]
+      ]
+    },
+    {
+      "k": "law",
+      "t": "Pays when customers or regulators come after you",
+      "s": "pays when customers or regulators come after you",
+      "y": "A leak of customer data becomes a lawsuit.",
+      "q": "Which lawsuits and government fines do you exclude, and what is the limit?",
+      "r": []
+    },
+    {
+      "k": "ask",
+      "t": "Says what it requires before you sign",
+      "s": "says what it requires before you sign",
+      "y": "A wrong answer on the form can cancel the policy.",
+      "q": "Which of our answers would void the policy if they turned out to be wrong?",
+      "r": []
+    },
+    {
+      "k": "strong",
+      "t": "Has a strong company behind it",
+      "s": "has a strong company behind it",
+      "y": "The paper behind the brand is what pays.",
+      "q": "Who pays our claim in the end, and what is their financial strength rating?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

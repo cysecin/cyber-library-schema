@@ -1,0 +1,168 @@
+{
+  "id": "microsegmentation",
+  "area": "networks",
+  "name": "Microsegmentation",
+  "summary": "Tools that split a network into small zones so an intruder cannot move around.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(a)(1)",
+      "t": "… allow access only to those persons or software programs that have been granted access rights …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(1)(ii)",
+      "t": "Limit authorized users' access only to customer information that they need to perform their duties and functions …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(x)",
+      "t": "Monitor, control, and protect organizational communications … at the external boundaries and key internal boundaries of the information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.1",
+      "t": "Monitor, control, and protect communications (i.e., information transmitted or received by organizational systems) at the external boundaries and key internal boundaries of organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "map",
+      "t": "Shows what talks to what before you block",
+      "s": "shows what talks to what before you block",
+      "y": "Blocking blind stops the business.",
+      "q": "How many weeks must you watch before the traffic map is complete?",
+      "r": [
+        [
+          "cis",
+          "3.8"
+        ],
+        [
+          "csf",
+          "ID.AM-03"
+        ]
+      ]
+    },
+    {
+      "k": "block",
+      "t": "Blocks traffic between machines by rule",
+      "s": "blocks traffic between machines by rule",
+      "y": "It keeps one stolen laptop from becoming the whole company.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "13.4"
+        ],
+        [
+          "csf",
+          "PR.IR-01"
+        ]
+      ]
+    },
+    {
+      "k": "mfa",
+      "t": "Asks for a second step before admin ports open",
+      "s": "asks for a second step before admin ports open",
+      "y": "Remote desktop between servers is how ransomware spreads.",
+      "q": "Before an admin port opens, which second sign-in step do you ask for?",
+      "r": [
+        [
+          "cis",
+          "6.5"
+        ]
+      ]
+    },
+    {
+      "k": "noagent",
+      "t": "Covers machines that can't take an agent",
+      "s": "covers machines that can't take an agent",
+      "y": "Medical, factory and old systems are the ones most in need.",
+      "q": "How do you block traffic on machines that can't take your software?",
+      "r": [
+        [
+          "cis",
+          "13.4"
+        ]
+      ]
+    },
+    {
+      "k": "cloud",
+      "t": "Same rules in the data center and the cloud",
+      "s": "keeps the same rules in the data center and the cloud",
+      "y": "Two sets of rules drift apart.",
+      "q": "Which of our clouds follow the same rules as our data center?",
+      "r": [
+        [
+          "csf",
+          "PR.IR-01"
+        ]
+      ]
+    },
+    {
+      "k": "test",
+      "t": "Tests a rule before it blocks",
+      "s": "tests a rule before it blocks",
+      "y": "A wrong rule at noon is an outage.",
+      "q": "",
+      "r": []
+    },
+    {
+      "k": "auto",
+      "t": "Writes most rules by itself",
+      "s": "writes most rules by itself",
+      "y": "Projects fail when someone has to write thousands of rules by hand.",
+      "q": "How many of our rules will your team write in the first 90 days?",
+      "r": []
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

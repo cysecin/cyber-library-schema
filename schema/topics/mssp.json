@@ -1,0 +1,130 @@
+{
+  "id": "mssp",
+  "area": "services",
+  "name": "Managed security providers",
+  "summary": "Smaller U.S. firms that run security for their clients.",
+  "audience_sizes": [
+    "S",
+    "M"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(b)(1)",
+      "t": "… only if the covered entity obtains satisfactory assurances, in accordance with § 164.314(a), that the business associate will appropriately safeguard the information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(f)(1)",
+      "t": "Taking reasonable steps to select and retain service providers that are capable of maintaining appropriate safeguards …"
+    },
+    {
+      "s": "glba",
+      "r": "III.D.1",
+      "t": "Exercise appropriate due diligence in selecting its service providers"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.6",
+      "t": "Monitor organizational systems, including inbound and outbound communications traffic, to detect attacks and indicators of potential attacks."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "watch",
+      "t": "People watching day and night",
+      "s": "has people watching day and night",
+      "y": "Attackers prefer holidays.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "DE.AE-02"
+        ]
+      ]
+    },
+    {
+      "k": "fit",
+      "t": "Usually works with companies your size",
+      "s": "usually works with companies your size",
+      "y": "You don't want to be the smallest customer, or the largest.",
+      "q": "Who are three customers our size, and may we call one?",
+      "r": []
+    },
+    {
+      "k": "act",
+      "t": "Can act, not only send alerts",
+      "s": "can act, not only send alerts",
+      "y": "You are hiring hands, not another inbox.",
+      "q": "Which fixes do your people make, and which come back to us?",
+      "r": [
+        [
+          "csf",
+          "RS.MI-01"
+        ]
+      ]
+    },
+    {
+      "k": "rules",
+      "t": "Knows the rules of your industry",
+      "s": "knows the rules of your industry",
+      "y": "A dentist and a defense shop answer to different people.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "guide",
+      "t": "Gives you someone to plan with",
+      "s": "gives you someone to plan with",
+      "y": "You need to know what to do next year, too.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "GV.RR-02"
+        ]
+      ]
+    },
+    {
+      "k": "proof",
+      "t": "Checked by an outside auditor itself",
+      "s": "is itself checked by an outside auditor",
+      "y": "They hold the keys to your company.",
+      "q": "May we see your own SOC 2 report?",
+      "r": [
+        [
+          "csf",
+          "GV.SC-06"
+        ]
+      ]
+    },
+    {
+      "k": "time",
+      "t": "Promises how fast it answers",
+      "s": "promises how fast it answers",
+      "y": "Ask for it in the contract.",
+      "q": "What answer time goes in the contract, nights and weekends included?",
+      "r": [
+        [
+          "cis",
+          "15.4"
+        ]
+      ]
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

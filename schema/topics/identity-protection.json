@@ -1,0 +1,110 @@
+{
+  "id": "identity-protection",
+  "area": "risk-people",
+  "name": "Identity theft protection",
+  "summary": "Monitoring and recovery help when personal data is stolen.",
+  "audience_sizes": [
+    "H"
+  ],
+  "regulations": [],
+  "buyer_criteria": [
+    {
+      "k": "help",
+      "t": "A person fixes it for you",
+      "s": "has a person fix it for you",
+      "y": "It takes months of phone calls.",
+      "q": "Do you make the calls for us, or do you give us a list?",
+      "r": []
+    },
+    {
+      "k": "credit",
+      "t": "Watches all three credit bureaus",
+      "s": "watches all three credit bureaus",
+      "y": "A thief picks the one you don't watch.",
+      "q": "How often do you check each of the three credit bureaus?",
+      "r": []
+    },
+    {
+      "k": "ins",
+      "t": "Pays back stolen money, not only expenses",
+      "s": "pays back stolen money, not only expenses",
+      "y": "Many policies pay for lawyers but not for the money.",
+      "q": "What does the policy pay for a transfer we were tricked into making?",
+      "r": []
+    },
+    {
+      "k": "kids",
+      "t": "Covers children and parents",
+      "s": "covers children and parents",
+      "y": "A child's number can be used for years before anyone looks.",
+      "q": "How many children and parents can we add at this price?",
+      "r": []
+    },
+    {
+      "k": "dark",
+      "t": "Tells you when your data leaks",
+      "s": "tells you when your data leaks",
+      "y": "So you change the password first.",
+      "q": "When our data leaks, what do you tell us, and how soon?",
+      "r": []
+    },
+    {
+      "k": "price",
+      "t": "The price after the first year is clear",
+      "s": "makes the price after the first year clear",
+      "y": "It often doubles.",
+      "q": "What will we pay in the second year?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xmonth",
+      "t": "Paid by the month",
+      "s": "can be paid month by month",
+      "y": "You can leave when it does not fit, without paying for the rest of a year.",
+      "q": "Can we pay month by month, and stop with a month’s notice?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

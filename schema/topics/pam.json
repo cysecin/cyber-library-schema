@@ -1,0 +1,243 @@
+{
+  "id": "pam",
+  "area": "identity",
+  "name": "Privileged access",
+  "summary": "Vaults and controls for administrator accounts.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(a)(1)",
+      "t": "… allow access only to those persons or software programs that have been granted access rights …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(1)(ii)",
+      "t": "Limit authorized users' access only to customer information that they need to perform their duties and functions …"
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.a",
+      "t": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals …"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(ii)",
+      "t": "Limit information system access to the types of transactions and functions that authorized users are permitted to execute."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.1.5",
+      "t": "Employ the principle of least privilege, including for specific security functions and privileged accounts."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "vault",
+      "t": "Keeps administrator passwords in a vault",
+      "s": "keeps administrator passwords in a vault",
+      "y": "Shared passwords in a spreadsheet are found in the first hour.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "5.2"
+        ],
+        [
+          "csf",
+          "PR.AA-01"
+        ]
+      ]
+    },
+    {
+      "k": "jit",
+      "t": "Gives rights for one task, then takes them back",
+      "s": "gives rights for one task, then takes them back",
+      "y": "Rights that aren't there can't be stolen.",
+      "q": "Can we end the week with no permanent administrators at all?",
+      "r": [
+        [
+          "cis",
+          "5.4"
+        ],
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "mfa",
+      "t": "Asks for a second step before every admin session",
+      "s": "asks for a second step before every admin session",
+      "y": "Every insurer now asks for this one.",
+      "q": "Is the second step asked every session, or only at first sign-in?",
+      "r": [
+        [
+          "cis",
+          "6.5"
+        ]
+      ]
+    },
+    {
+      "k": "rec",
+      "t": "Records what administrators do",
+      "s": "records what administrators do",
+      "y": "It shows what was changed, by whom, and helps undo it.",
+      "q": "How long are the recordings kept, and who can delete them?",
+      "r": [
+        [
+          "cis",
+          "8.5"
+        ],
+        [
+          "csf",
+          "DE.CM-03"
+        ]
+      ]
+    },
+    {
+      "k": "rotate",
+      "t": "Changes passwords by itself",
+      "s": "changes passwords by itself",
+      "y": "A password that changes after each use is worthless to a thief.",
+      "q": "On which of our systems can't you change passwords by yourself?",
+      "r": [
+        [
+          "cis",
+          "5.2"
+        ]
+      ]
+    },
+    {
+      "k": "find",
+      "t": "Finds privileged accounts you forgot",
+      "s": "finds privileged accounts you forgot",
+      "y": "The forgotten service account is the one that gets used.",
+      "q": "Where do you look for admin accounts that nobody listed?",
+      "r": [
+        [
+          "cis",
+          "5.1"
+        ],
+        [
+          "cis",
+          "5.5"
+        ]
+      ]
+    },
+    {
+      "k": "vendor",
+      "t": "Lets outside support in without a VPN",
+      "s": "lets outside support in without a VPN",
+      "y": "Many break-ins start at a supplier.",
+      "q": "Without a VPN, how does outside support get in, and who approves it?",
+      "r": [
+        [
+          "cis",
+          "6.4"
+        ],
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "apps",
+      "t": "Covers passwords used by programs",
+      "s": "covers passwords used by programs",
+      "y": "Programs have more passwords than people do.",
+      "q": "How do our programs get a password without storing it?",
+      "r": [
+        [
+          "cis",
+          "5.5"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

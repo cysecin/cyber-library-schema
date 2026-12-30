@@ -1,0 +1,193 @@
+{
+  "id": "ai-security",
+  "area": "cloud-apps",
+  "name": "AI security",
+  "summary": "Tools that protect AI models, prompts and the data people put into AI.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(b)(1)",
+      "t": "… only if the covered entity obtains satisfactory assurances, in accordance with § 164.314(a), that the business associate will appropriately safeguard the information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(f)(1)",
+      "t": "Taking reasonable steps to select and retain service providers that are capable of maintaining appropriate safeguards …"
+    },
+    {
+      "s": "glba",
+      "r": "III.D.1",
+      "t": "Exercise appropriate due diligence in selecting its service providers"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(iii)",
+      "t": "Verify and control/limit connections to and use of external information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.1.20",
+      "t": "Verify and control/limit connections to and use of external systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "see",
+      "t": "Shows which AI tools your staff use",
+      "s": "shows which AI tools your staff use",
+      "y": "You can't set rules for what you don't see.",
+      "q": "Which AI tools would you miss on phones and personal accounts?",
+      "r": [
+        [
+          "cis",
+          "2.1"
+        ],
+        [
+          "csf",
+          "ID.AM-02"
+        ]
+      ]
+    },
+    {
+      "k": "data",
+      "t": "Keeps company data out of AI tools",
+      "s": "keeps company data out of AI tools",
+      "y": "Contracts and code get pasted every day.",
+      "q": "",
+      "r": [
+        [
+          "owaspllm",
+          "LLM02:2025"
+        ],
+        [
+          "cis",
+          "3.13"
+        ]
+      ]
+    },
+    {
+      "k": "inject",
+      "t": "Blocks hidden instructions to your AI (prompt injection)",
+      "s": "blocks hidden instructions to your AI (prompt injection)",
+      "y": "A web page can tell your assistant what to do.",
+      "q": "How do you measure what gets through, and who tested it?",
+      "r": [
+        [
+          "owaspllm",
+          "LLM01:2025"
+        ]
+      ]
+    },
+    {
+      "k": "test",
+      "t": "Attacks your AI before others do",
+      "s": "attacks your AI before others do",
+      "y": "An AI feature fails in ways normal tests don't look for.",
+      "q": "",
+      "r": [
+        [
+          "airmf",
+          "MEASURE 2.7"
+        ]
+      ]
+    },
+    {
+      "k": "agent",
+      "t": "Limits what an AI agent may do",
+      "s": "limits what an AI agent may do",
+      "y": "An agent with your rights can do your damage.",
+      "q": "When must an AI agent stop and wait for our yes?",
+      "r": [
+        [
+          "owaspllm",
+          "LLM06:2025"
+        ],
+        [
+          "csf",
+          "PR.AA-05"
+        ]
+      ]
+    },
+    {
+      "k": "model",
+      "t": "Checks the models you download",
+      "s": "checks the models you download",
+      "y": "A model file can carry a program inside.",
+      "q": "What happens when an AI model we download has a program hidden inside?",
+      "r": [
+        [
+          "owaspllm",
+          "LLM03:2025"
+        ],
+        [
+          "cis",
+          "16.5"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xday",
+      "t": "Support day and night",
+      "s": "offers support day and night",
+      "y": "Trouble does not wait for office hours.",
+      "q": "Is support reachable day and night, and is that in the price?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

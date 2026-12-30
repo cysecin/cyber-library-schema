@@ -1,0 +1,229 @@
+{
+  "id": "encryption-keys",
+  "area": "data-email",
+  "name": "Encryption and key management",
+  "summary": "Encryption for data and the systems that hold the keys.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(a)(2)(iv)",
+      "t": "Implement a mechanism to encrypt and decrypt electronic protected health information."
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(c)(3)",
+      "t": "Protect by encryption all customer information held or transmitted by you both in transit over external networks and at rest."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.c",
+      "t": "Encryption of electronic customer information, including while in transit or in storage on networks or systems to which unauthorized individuals may have access"
+    },
+    {
+      "s": "cmmc",
+      "r": "3.13.16",
+      "t": "Protect the confidentiality of CUI at rest."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "hold",
+      "t": "You hold the key, not the cloud provider",
+      "s": "lets you hold the key, not the cloud provider",
+      "y": "Who holds the key decides who can open the data.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "3.11"
+        ],
+        [
+          "csf",
+          "PR.DS-01"
+        ]
+      ]
+    },
+    {
+      "k": "hsm",
+      "t": "Keys stay in tamper-proof hardware (FIPS 140-3)",
+      "s": "keeps keys in tamper-proof hardware (FIPS 140-3)",
+      "y": "Government and payment rules name it.",
+      "q": "What is the certificate number, and is it FIPS 140-3?",
+      "r": [
+        [
+          "fips1403",
+          ""
+        ],
+        [
+          "csf",
+          "PR.DS-01"
+        ]
+      ]
+    },
+    {
+      "k": "pqc",
+      "t": "Supports the new post-quantum standards",
+      "s": "supports the new post-quantum standards",
+      "y": "Keys and signatures take the longest to replace, so start here.",
+      "q": "Which of ML-KEM, ML-DSA and SLH-DSA run in the version we would buy?",
+      "r": [
+        [
+          "fips203",
+          ""
+        ],
+        [
+          "fips204",
+          ""
+        ],
+        [
+          "fips205",
+          ""
+        ]
+      ]
+    },
+    {
+      "k": "life",
+      "t": "Changes and retires keys on schedule",
+      "s": "changes and retires keys on schedule",
+      "y": "A key that never changes is a key someone may already have.",
+      "q": "",
+      "r": [
+        [
+          "cis",
+          "3.11"
+        ]
+      ]
+    },
+    {
+      "k": "what",
+      "t": "Covers files, databases and applications",
+      "s": "covers files, databases and applications",
+      "y": "One gap leaves a plain copy.",
+      "q": "Which of our files, databases or applications would stay unencrypted?",
+      "r": [
+        [
+          "cis",
+          "3.11"
+        ]
+      ]
+    },
+    {
+      "k": "log",
+      "t": "Records every use of a key",
+      "s": "records every use of a key",
+      "y": "It shows who opened what.",
+      "q": "What is recorded each time a key is used, and who can erase it?",
+      "r": [
+        [
+          "cis",
+          "3.14"
+        ]
+      ]
+    },
+    {
+      "k": "std",
+      "t": "Works with other makers through open standards",
+      "s": "works with other makers through open standards",
+      "y": "You will change storage before you change keys.",
+      "q": "Which storage and database makers can use your keys through an open standard?",
+      "r": []
+    },
+    {
+      "k": "up",
+      "t": "Keeps running if one unit fails",
+      "s": "keeps running if one unit fails",
+      "y": "No key, no data, for anyone.",
+      "q": "",
+      "r": [
+        [
+          "csf",
+          "PR.IR-04"
+        ]
+      ]
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xgoogle",
+      "t": "Works with Google Workspace",
+      "s": "works with Google Workspace",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Google Workspace edition does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xaudit",
+      "t": "Checked by outside auditors",
+      "s": "is checked by outside auditors",
+      "y": "An auditor from outside has looked at how the maker protects your data (SOC 2 or ISO 27001).",
+      "q": "Can we read your latest SOC 2 report or ISO 27001 certificate?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    }
+  ]
+}

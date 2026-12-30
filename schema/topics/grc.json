@@ -1,0 +1,170 @@
+{
+  "id": "grc",
+  "area": "risk-people",
+  "name": "GRC and compliance automation",
+  "summary": "Tools that track controls, evidence and audits.",
+  "audience_sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.308(a)(1)(ii)(B)",
+      "t": "Implement security measures sufficient to reduce risks and vulnerabilities to a reasonable and appropriate level …"
+    },
+    {
+      "s": "ftc",
+      "r": "314.4(i)",
+      "t": "Require your Qualified Individual to report in writing, regularly and at least annually, to your board of directors or equivalent governing body."
+    },
+    {
+      "s": "glba",
+      "r": "III.F",
+      "t": "Each national bank or Federal savings association shall report to its board or an appropriate committee of the board at least annually."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.12.2",
+      "t": "Develop and implement plans of action designed to correct deficiencies and reduce or eliminate vulnerabilities in organizational systems."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "map",
+      "t": "One answer counts for many rules",
+      "s": "makes one answer count for many rules",
+      "y": "SOC 2, ISO 27001 and HIPAA ask the same things in other words.",
+      "q": "After we finish our first standard, how much of the second is already done?",
+      "r": [
+        [
+          "csf",
+          "GV.OC-03"
+        ]
+      ]
+    },
+    {
+      "k": "auto",
+      "t": "Collects the proof by itself",
+      "s": "collects the proof by itself",
+      "y": "Screenshots eat weeks every year.",
+      "q": "Which of our systems do you read by yourself, and which need screenshots?",
+      "r": [
+        [
+          "csf",
+          "GV.OV-03"
+        ]
+      ]
+    },
+    {
+      "k": "risk",
+      "t": "Keeps a risk list with an owner and a date",
+      "s": "keeps a risk list with an owner and a date",
+      "y": "Auditors and boards both start there.",
+      "q": "When a risk passes its due date, who gets told?",
+      "r": [
+        [
+          "csf",
+          "GV.RM-06"
+        ],
+        [
+          "csf",
+          "ID.RA-06"
+        ]
+      ]
+    },
+    {
+      "k": "audit",
+      "t": "Your own auditor accepts it",
+      "s": "is accepted by your own auditor",
+      "y": "A tool your auditor won't open doubles the work.",
+      "q": "May we choose the auditor?",
+      "r": []
+    },
+    {
+      "k": "policy",
+      "t": "Keeps policies and who read them",
+      "s": "keeps policies and who read them",
+      "y": "\"We told them\" needs a date and a name.",
+      "q": "How do you prove that one person read one policy, and when?",
+      "r": [
+        [
+          "csf",
+          "GV.PO-01"
+        ]
+      ]
+    },
+    {
+      "k": "vendor",
+      "t": "Tracks your suppliers too",
+      "s": "tracks your suppliers too",
+      "y": "Every framework now asks about them.",
+      "q": "How many suppliers are included, and what do you check about each?",
+      "r": [
+        [
+          "cis",
+          "15.1"
+        ]
+      ]
+    },
+    {
+      "k": "quest",
+      "t": "Answers customer questionnaires",
+      "s": "answers customer questionnaires",
+      "y": "They hold up your sales.",
+      "q": "What share of a customer's questionnaire do you fill in by yourself?",
+      "r": []
+    },
+    {
+      "k": "xlow",
+      "t": "Costs less than the others",
+      "s": "costs less than the others",
+      "y": "The same job can cost several times more under another name. Of the known prices, the lowest third is a yes and the highest third a no.",
+      "q": "What does a year cost us, everything included, and what does the second year cost?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xtry",
+      "t": "Free to try first",
+      "s": "can be tried free of charge first",
+      "y": "You see it work in your own place before you pay.",
+      "q": "Can we try it free of charge first, with everything switched on?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    },
+    {
+      "k": "xcloud",
+      "t": "Runs in the cloud",
+      "s": "runs in the cloud",
+      "y": "There is no server of your own to set up, and the maker keeps it up to date.",
+      "q": "Does it run entirely in your cloud, or do we have to install something?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xms",
+      "t": "Works with Microsoft 365",
+      "s": "works with Microsoft 365",
+      "y": "It uses the accounts and the mail you already have.",
+      "q": "Which Microsoft 365 plan does it need, and what does it read there?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}

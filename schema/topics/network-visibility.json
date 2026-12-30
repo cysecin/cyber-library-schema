@@ -1,0 +1,119 @@
+{
+  "id": "network-visibility",
+  "area": "networks",
+  "name": "Network visibility and packet capture",
+  "summary": "Taps, packet brokers and capture tools that feed traffic to security tools.",
+  "audience_sizes": [
+    "M",
+    "L"
+  ],
+  "regulations": [
+    {
+      "s": "hipaa",
+      "r": "164.312(b)",
+      "t": "Implement hardware, software, and/or procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information."
+    },
+    {
+      "s": "glba",
+      "r": "III.C.1.f",
+      "t": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems"
+    },
+    {
+      "s": "far",
+      "r": "(b)(1)(x)",
+      "t": "Monitor, control, and protect organizational communications … at the external boundaries and key internal boundaries of the information systems."
+    },
+    {
+      "s": "cmmc",
+      "r": "3.14.6",
+      "t": "Monitor organizational systems, including inbound and outbound communications traffic, to detect attacks and indicators of potential attacks."
+    }
+  ],
+  "buyer_criteria": [
+    {
+      "k": "copy",
+      "t": "Copies traffic without slowing or stopping it",
+      "s": "copies traffic without slowing or stopping it",
+      "y": "A security tool that breaks the network gets unplugged.",
+      "q": "When your box fails, what happens to our network?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-01"
+        ]
+      ]
+    },
+    {
+      "k": "clean",
+      "t": "Sends each tool only the traffic it needs",
+      "s": "sends each tool only the traffic it needs",
+      "y": "Tools are priced by volume, so this can pay for itself.",
+      "q": "Which of our tools would get less traffic, and by how much?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-01"
+        ]
+      ]
+    },
+    {
+      "k": "cloud",
+      "t": "Covers virtual and cloud traffic",
+      "s": "covers virtual and cloud traffic",
+      "y": "Traffic between two cloud servers never crosses your switch.",
+      "q": "In which clouds can you copy traffic between two servers?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-01"
+        ]
+      ]
+    },
+    {
+      "k": "decrypt",
+      "t": "Opens encrypted traffic once for every tool",
+      "s": "opens encrypted traffic once for every tool",
+      "y": "Opening it five times costs five times the speed.",
+      "q": "How much encrypted traffic can one box open for all our tools at once?",
+      "r": [
+        [
+          "csf",
+          "DE.CM-01"
+        ]
+      ]
+    },
+    {
+      "k": "store",
+      "t": "Records traffic so you can go back in time",
+      "s": "records traffic so you can go back in time",
+      "y": "Without a recording the question what left has no answer.",
+      "q": "How many days of our traffic fit before the oldest is erased?",
+      "r": [
+        [
+          "csf",
+          "RS.AN-07"
+        ]
+      ]
+    },
+    {
+      "k": "xown",
+      "t": "Runs on your own equipment",
+      "s": "can run on your own equipment",
+      "y": "Your data stays on machines you control.",
+      "q": "Can it run on our own equipment, and what does it still send to you?",
+      "r": [],
+      "g": true,
+      "z": "SML"
+    },
+    {
+      "k": "xus",
+      "t": "Maker in the United States",
+      "s": "comes from a maker in the United States",
+      "y": "Some customers and public contracts ask where a maker has its home.",
+      "q": "Where is your company based, and in which country is our data kept?",
+      "r": [],
+      "g": true,
+      "z": "HSML"
+    }
+  ]
+}
